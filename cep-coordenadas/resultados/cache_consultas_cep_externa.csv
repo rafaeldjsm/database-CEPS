@@ -1,0 +1,346 @@
+cep,tipo_cep,municipio_declarado,codigos_ibge,fonte_consulta,status_consulta,latitude_retornada,longitude_retornada,cidade_retornada,uf_retornada,conferencia_municipio,decisao,data_hora_consulta
+42811160,especifico,CAMAÇARI/BA,2905701,BrasilAPI v2,brasilapi_ok,-12.697500,-38.324170,Camaçari,BA,within_poligono_ibge,aceito,2026-12-25T20:26:30-03:00
+60873652,especifico,FORTALEZA/CE,2304400,BrasilAPI v2,brasilapi_ok,-3.717220,-38.543060,Fortaleza,CE,within_poligono_ibge,aceito,2026-12-25T20:26:35-03:00
+65636180,especifico,TIMON/MA,2112209,BrasilAPI v2,brasilapi_ok,-5.094170,-42.836670,Timon,MA,within_poligono_ibge,aceito,2026-12-25T20:26:39-03:00
+65906001,especifico,IMPERATRIZ/MA,2105302,BrasilAPI v2,brasilapi_http_404;nominatim_sem_retorno,,,,,,sinalizado_sem_coordenada,2026-12-25T20:26:45-03:00
+08030590,especifico,SÃO PAULO/SP,3550308,BrasilAPI v2,brasilapi_ok,-23.547500,-46.636110,São Paulo,SP,within_poligono_ibge,aceito,2026-12-25T20:26:51-03:00
+25560355,especifico,SÃO JOÃO DE MERITI/RJ,3305109,BrasilAPI v2,brasilapi_ok,-22.803890,-43.372220,São João de Meriti,RJ,within_poligono_ibge,aceito,2026-12-25T20:26:55-03:00
+26445325,especifico,JAPERI/RJ,3302270,BrasilAPI v2,brasilapi_ok,-22.643060,-43.653330,Japeri,RJ,within_poligono_ibge,aceito,2026-12-25T20:26:59-03:00
+38305006,especifico,ITUIUTABA/MG,3134202,BrasilAPI v2,brasilapi_ok,-18.974280,-49.462120,Ituiutaba,MG,within_poligono_ibge,aceito,2026-12-25T20:27:05-03:00
+47800320,especifico,BARREIRAS/BA,2903201,BrasilAPI v2,brasilapi_ok,-12.152780,-44.990000,Barreiras,BA,within_poligono_ibge,aceito,2026-12-25T20:27:09-03:00
+54730810,especifico,SÃO LOURENÇO DA MATA/PE,2613701,BrasilAPI v2,brasilapi_ok,-8.002220,-35.018330,São Lourenço da Mata,PE,within_poligono_ibge,aceito,2026-12-25T20:27:13-03:00
+60870640,especifico,FORTALEZA/CE,2304400,BrasilAPI v2,brasilapi_ok,-3.717220,-38.543060,Fortaleza,CE,within_poligono_ibge,aceito,2026-12-25T20:27:16-03:00
+61652140,especifico,CAUCAIA/CE,2303709,BrasilAPI v2,brasilapi_ok,-3.736110,-38.653060,Caucaia,CE,within_poligono_ibge,aceito,2026-12-25T20:27:22-03:00
+65090272,especifico,SÃO LUÍS/MA,2111300,BrasilAPI v2,brasilapi_ok,-2.529720,-44.302780,São Luís,MA,within_poligono_ibge,aceito,2026-12-25T20:27:26-03:00
+69318705,especifico,BOA VISTA/RR,1400100,BrasilAPI v2,brasilapi_ok,2.819720,-60.673330,Boa Vista,RR,within_poligono_ibge,aceito,2026-12-25T20:27:31-03:00
+86188766,especifico,CAMBÉ/PR,4103701,BrasilAPI v2,brasilapi_ok,-23.275830,-51.278330,Cambé,PR,within_poligono_ibge,aceito,2026-12-25T20:27:35-03:00
+06784620,especifico,TABOÃO DA SERRA/SP,3552809,BrasilAPI v2,brasilapi_ok,-23.626110,-46.791670,Taboão da Serra,SP,fora_poligono_ibge,sinalizado_fora_municipio,2026-12-25T20:27:39-03:00
+09170535,especifico,SANTO ANDRÉ/SP,3547809,BrasilAPI v2,brasilapi_ok,-23.663890,-46.538330,Santo André,SP,within_poligono_ibge,aceito,2026-12-25T20:27:44-03:00
+12226991,especifico,SÃO JOSÉ DOS CAMPOS/SP,3549904,BrasilAPI v2,brasilapi_ok,-23.179440,-45.886940,São José dos Campos,SP,within_poligono_ibge,aceito,2026-12-25T20:27:48-03:00
+13280971,especifico,VINHEDO/SP,3556701,BrasilAPI v2,brasilapi_http_404;nominatim_sem_retorno,,,,,,sinalizado_sem_coordenada,2026-12-25T20:27:53-03:00
+13562420,especifico,SAO CARLOS/SP,3548906,BrasilAPI v2,brasilapi_ok,-22.017500,-47.890830,São Carlos,SP,within_poligono_ibge,aceito,2026-12-25T20:27:57-03:00
+14056073,especifico,RIBEIRÃO PRETO/SP,3543402,BrasilAPI v2,brasilapi_ok,-21.177500,-47.810280,Ribeirão Preto,SP,within_poligono_ibge,aceito,2026-12-25T20:28:01-03:00
+18112390,especifico,VOTORANTIM/SP,3557006,BrasilAPI v2,brasilapi_ok,-23.546670,-47.437780,Votorantim,SP,within_poligono_ibge,aceito,2026-12-25T20:28:05-03:00
+20911300,especifico,RIO DE JANEIRO/RJ,3304557,BrasilAPI v2,brasilapi_ok,-22.906420,-43.182230,Rio de Janeiro,RJ,within_poligono_ibge,aceito,2026-12-25T20:28:09-03:00
+21725180,especifico,RIO DE JANEIRO/RJ,3304557,BrasilAPI v2,brasilapi_ok,-22.906420,-43.182230,Rio de Janeiro,RJ,within_poligono_ibge,aceito,2026-12-25T20:28:13-03:00
+24727319,especifico,SÃO GONÇALO/RJ,3304904,BrasilAPI v2,brasilapi_ok,-22.826940,-43.053890,São Gonçalo,RJ,within_poligono_ibge,aceito,2026-12-25T20:28:18-03:00
+24755023,especifico,SÃO GONÇALO/RJ,3304904,BrasilAPI v2,brasilapi_ok,-22.826940,-43.053890,São Gonçalo,RJ,within_poligono_ibge,aceito,2026-12-25T20:28:21-03:00
+27323790,especifico,BARRA MANSA/RJ,3300407,BrasilAPI v2,brasilapi_ok,-22.544170,-44.171390,Barra Mansa,RJ,within_poligono_ibge,aceito,2026-12-25T20:28:25-03:00
+27971758,especifico,MACAÉ/RJ,3302403,BrasilAPI v2,brasilapi_ok,-22.384840,-41.783240,Macaé,RJ,within_poligono_ibge,aceito,2026-12-25T20:28:32-03:00
+28634070,especifico,NOVA FRIBURGO/RJ,3303401,BrasilAPI v2,brasilapi_ok,-22.281940,-42.531110,Nova Friburgo,RJ,within_poligono_ibge,aceito,2026-12-25T20:28:36-03:00
+28634235,especifico,NOVA FRIBURGO/RJ,3303401,BrasilAPI v2,brasilapi_ok,-22.281940,-42.531110,Nova Friburgo,RJ,within_poligono_ibge,aceito,2026-12-25T20:28:39-03:00
+42802540,especifico,CAMAÇARI/BA,2905701,Nominatim (OpenStreetMap),nominatim_ok,-12.721122,-38.318927,Camaçari,Bahia,within_poligono_ibge,aceito,2026-12-25T20:28:43-03:00
+44082290,especifico,FEIRA DE SANTANA/BA,2910800,BrasilAPI v2,brasilapi_ok,-12.266670,-38.966670,Feira de Santana,BA,within_poligono_ibge,aceito,2026-12-25T20:28:47-03:00
+48030530,especifico,ALAGOINHAS/BA,2900702,BrasilAPI v2,brasilapi_ok,-12.135560,-38.419170,Alagoinhas,BA,within_poligono_ibge,aceito,2026-12-25T20:28:51-03:00
+48060500,especifico,ALAGOINHAS/BA,2900702,BrasilAPI v2,brasilapi_ok,-12.135560,-38.419170,Alagoinhas,BA,within_poligono_ibge,aceito,2026-12-25T20:28:55-03:00
+48610472,especifico,PAULO AFONSO/BA,2924009,BrasilAPI v2,brasilapi_ok,-9.406110,-38.214720,Paulo Afonso,BA,dentro_bbox_sem_poligono,aceito_triagem_bbox,2026-12-25T20:29:23-03:00
+48905630,especifico,JUAZEIRO/BA,2918407,BrasilAPI v2,brasilapi_http_404;nominatim_sem_retorno,,,,,,sinalizado_sem_coordenada,2026-12-25T20:29:27-03:00
+55643450,especifico,GRAVATÁ/PE,2606408,BrasilAPI v2,brasilapi_ok,-8.201110,-35.564720,Gravatá,PE,within_poligono_ibge,aceito,2026-12-25T20:29:31-03:00
+58069110,especifico,JOÃO PESSOA/PB,2507507,BrasilAPI v2,brasilapi_ok,-7.115000,-34.863060,João Pessoa,PB,within_poligono_ibge,aceito,2026-12-25T20:29:35-03:00
+58706240,especifico,PATOS/PB,2510808,BrasilAPI v2,brasilapi_ok,-7.024440,-37.280000,Patos,PB,within_poligono_ibge,aceito,2026-12-25T20:29:39-03:00
+59143455,especifico,PARNAMIRIM/RN,2403251,BrasilAPI v2,brasilapi_ok,-5.915560,-35.262780,Parnamirim,RN,within_poligono_ibge,aceito,2026-12-25T20:29:43-03:00
+63018120,especifico,JUAZEIRO DO NORTE/CE,2307304,BrasilAPI v2,brasilapi_ok,-7.213060,-39.315280,Juazeiro do Norte,CE,within_poligono_ibge,aceito,2026-12-25T20:29:48-03:00
+65400970,especifico,CODÓ/MA,2103307,BrasilAPI v2,brasilapi_ok,-4.453656,-43.887781,Codó,MA,within_poligono_ibge,aceito,2026-12-25T20:29:53-03:00
+65631100,especifico,TIMON/MA,2112209,BrasilAPI v2,brasilapi_ok,-5.094170,-42.836670,Timon,MA,within_poligono_ibge,aceito,2026-12-25T20:29:57-03:00
+65636904,especifico,TIMON/MA,2112209,BrasilAPI v2,brasilapi_ok,-5.101377,-42.832392,Timon,MA,within_poligono_ibge,aceito,2026-12-25T20:29:58-03:00
+74705970,especifico,GOIÂNIA/GO,5208707,BrasilAPI v2,brasilapi_ok,-16.678610,-49.253890,Goiânia,GO,within_poligono_ibge,aceito,2026-12-25T20:30:02-03:00
+75705301,especifico,CATALÃO/GO,5205109,BrasilAPI v2,brasilapi_ok,-18.165830,-47.946390,Catalão,GO,within_poligono_ibge,aceito,2026-12-25T20:30:07-03:00
+81935385,especifico,CURITIBA/PR,4106902,BrasilAPI v2,brasilapi_ok,-25.427780,-49.273060,Curitiba,PR,within_poligono_ibge,aceito,2026-12-25T20:30:11-03:00
+84036430,especifico,PONTA GROSSA/PR,4119905,BrasilAPI v2,brasilapi_ok,-25.095000,-50.161940,Ponta Grossa,PR,within_poligono_ibge,aceito,2026-12-25T20:30:15-03:00
+93230555,especifico,SAPUCAIA DO SUL/RS,4320008,BrasilAPI v2,brasilapi_ok,-29.817820,-51.145510,Sapucaia do Sul,RS,within_poligono_ibge,aceito,2026-12-25T20:30:18-03:00
+93285410,especifico,ESTEIO/RS,4307708,BrasilAPI v2,brasilapi_ok,-29.861390,-51.179170,Esteio,RS,within_poligono_ibge,aceito,2026-12-25T20:30:23-03:00
+02831030,especifico,SÃO PAULO/SP,3550308,BrasilAPI v2,brasilapi_ok,-23.547500,-46.636110,São Paulo,SP,within_poligono_ibge,aceito,2026-12-25T20:35:41-03:00
+03472090,especifico,SÃO PAULO/SP,3550308,BrasilAPI v2,brasilapi_ok,-23.547500,-46.636110,São Paulo,SP,within_poligono_ibge,aceito,2026-12-25T20:35:44-03:00
+03685010,especifico,SÃO PAULO/SP,3550308,BrasilAPI v2,brasilapi_ok,-23.547500,-46.636110,São Paulo,SP,within_poligono_ibge,aceito,2026-12-25T20:35:47-03:00
+04257143,especifico,SÃO PAULO/SP,3550308,BrasilAPI v2,brasilapi_ok,-23.547500,-46.636110,São Paulo,SP,within_poligono_ibge,aceito,2026-12-25T20:35:50-03:00
+05818370,especifico,SÃO PAULO/SP,3550308,BrasilAPI v2,brasilapi_ok,-23.547500,-46.636110,São Paulo,SP,within_poligono_ibge,aceito,2026-12-25T20:35:53-03:00
+06194200,especifico,OSASCO/SP,3534401,BrasilAPI v2,brasilapi_ok,-23.532500,-46.791670,Osasco,SP,within_poligono_ibge,aceito,2026-12-25T20:35:57-03:00
+07830060,especifico,FRANCO DA ROCHA/SP,3516408,BrasilAPI v2,brasilapi_ok,-23.321670,-46.726940,Franco da Rocha,SP,within_poligono_ibge,aceito,2026-12-25T20:36:04-03:00
+07980040,especifico,FRANCISCO MORATO/SP,3516309,BrasilAPI v2,brasilapi_ok,-23.281670,-46.745280,Francisco Morato,SP,within_poligono_ibge,aceito,2026-12-25T20:36:09-03:00
+08030610,especifico,SÃO PAULO/SP,3550308,BrasilAPI v2,brasilapi_ok,-23.547500,-46.636110,São Paulo,SP,within_poligono_ibge,aceito,2026-12-25T20:36:12-03:00
+08121240,especifico,SÃO PAULO/SP,3550308,BrasilAPI v2,brasilapi_ok,-23.547500,-46.636110,São Paulo,SP,within_poligono_ibge,aceito,2026-12-25T20:36:17-03:00
+08340010,especifico,SÃO PAULO/SP,3550308,BrasilAPI v2,brasilapi_ok,-23.547500,-46.636110,São Paulo,SP,within_poligono_ibge,aceito,2026-12-25T20:36:20-03:00
+08340140,especifico,SÃO PAULO/SP,3550308,BrasilAPI v2,brasilapi_ok,-23.547500,-46.636110,São Paulo,SP,within_poligono_ibge,aceito,2026-12-25T20:36:23-03:00
+08341070,especifico,SÃO PAULO/SP,3550308,BrasilAPI v2,brasilapi_ok,-23.547500,-46.636110,São Paulo,SP,within_poligono_ibge,aceito,2026-12-25T20:36:26-03:00
+08341090,especifico,SÃO PAULO/SP,3550308,BrasilAPI v2,brasilapi_ok,-23.547500,-46.636110,São Paulo,SP,within_poligono_ibge,aceito,2026-12-25T20:36:29-03:00
+08431380,especifico,SÃO PAULO/SP,3550308,BrasilAPI v2,brasilapi_ok,-23.547500,-46.636110,São Paulo,SP,within_poligono_ibge,aceito,2026-12-25T20:36:32-03:00
+09181160,especifico,SANTO ANDRÉ/SP,3547809,BrasilAPI v2,brasilapi_ok,-23.663890,-46.538330,Santo André,SP,within_poligono_ibge,aceito,2026-12-25T20:36:35-03:00
+09181720,especifico,SANTO ANDRÉ/SP,3547809,BrasilAPI v2,brasilapi_ok,-23.663890,-46.538330,Santo André,SP,within_poligono_ibge,aceito,2026-12-25T20:36:39-03:00
+09390515,especifico,MAUÁ/SP,3529401,BrasilAPI v2,brasilapi_ok,-23.667780,-46.461390,Mauá,SP,within_poligono_ibge,aceito,2026-12-25T20:36:43-03:00
+09791320,especifico,SÃO BERNARDO DO CAMPO/SP,3548708,BrasilAPI v2,brasilapi_ok,-23.693890,-46.565000,São Bernardo do Campo,SP,within_poligono_ibge,aceito,2026-12-25T20:36:47-03:00
+11689418,especifico,UBATUBA/SP,3555406,BrasilAPI v2,brasilapi_ok,-23.433890,-45.071110,Ubatuba,SP,within_poligono_ibge,aceito,2026-12-25T20:36:52-03:00
+13012100,especifico,CAMPINAS/SP,3509502,BrasilAPI v2,brasilapi_ok,-22.905560,-47.060830,Campinas,SP,within_poligono_ibge,aceito,2026-12-25T20:36:56-03:00
+13060616,especifico,CAMPINAS/SP,3509502,BrasilAPI v2,brasilapi_ok,-22.905560,-47.060830,Campinas,SP,within_poligono_ibge,aceito,2026-12-25T20:36:59-03:00
+13185185,especifico,HORTOLÂNDIA/SP,3519071,BrasilAPI v2,brasilapi_ok,-22.858330,-47.220000,Hortolândia,SP,within_poligono_ibge,aceito,2026-12-25T20:37:03-03:00
+13218540,especifico,JUNDIAÍ/SP,3525904,BrasilAPI v2,brasilapi_ok,-23.186390,-46.884170,Jundiaí,SP,within_poligono_ibge,aceito,2026-12-25T20:37:07-03:00
+13256700,especifico,ITATIBA/SP,3523404,BrasilAPI v2,brasilapi_ok,-23.005830,-46.838890,Itatiba,SP,within_poligono_ibge,aceito,2026-12-25T20:37:11-03:00
+13349042,especifico,INDAIATUBA/SP,3520509,BrasilAPI v2,brasilapi_ok,-23.088420,-47.211900,Indaiatuba,SP,within_poligono_ibge,aceito,2026-12-25T20:37:17-03:00
+14056074,especifico,RIBEIRÃO PRETO/SP,3543402,BrasilAPI v2,brasilapi_ok,-21.177500,-47.810280,Ribeirão Preto,SP,within_poligono_ibge,aceito,2026-12-25T20:37:20-03:00
+14056076,especifico,RIBEIRÃO PRETO/SP,3543402,BrasilAPI v2,brasilapi_ok,-21.177500,-47.810280,Ribeirão Preto,SP,within_poligono_ibge,aceito,2026-12-25T20:37:23-03:00
+14056727,especifico,RIBEIRÃO PRETO/SP,3543402,BrasilAPI v2,brasilapi_ok,-21.177500,-47.810280,Ribeirão Preto,SP,within_poligono_ibge,aceito,2026-12-25T20:37:28-03:00
+14056730,especifico,RIBEIRÃO PRETO/SP,3543402,BrasilAPI v2,brasilapi_ok,-21.177500,-47.810280,Ribeirão Preto,SP,within_poligono_ibge,aceito,2026-12-25T20:37:31-03:00
+14056749,especifico,RIBEIRÃO PRETO/SP,3543402,BrasilAPI v2,brasilapi_ok,-21.177500,-47.810280,Ribeirão Preto,SP,within_poligono_ibge,aceito,2026-12-25T20:37:34-03:00
+14060660,especifico,RIBEIRÃO PRETO/SP,3543402,BrasilAPI v2,brasilapi_ok,-21.177500,-47.810280,Ribeirão Preto,SP,within_poligono_ibge,aceito,2026-12-25T20:37:37-03:00
+14165364,especifico,SERTÃOZINHO/SP,3551702,BrasilAPI v2,brasilapi_ok,-21.137780,-47.990280,Sertãozinho,SP,within_poligono_ibge,aceito,2026-12-25T20:37:42-03:00
+14177574,especifico,SERTÃOZINHO/SP,3551702,BrasilAPI v2,brasilapi_ok,-21.137780,-47.990280,Sertãozinho,SP,within_poligono_ibge,aceito,2026-12-25T20:37:46-03:00
+14179076,especifico,SERTÃOZINHO/SP,3551702,BrasilAPI v2,brasilapi_ok,-21.137780,-47.990280,Sertãozinho,SP,within_poligono_ibge,aceito,2026-12-25T20:37:50-03:00
+14210970,especifico,LUÍS ANTÔNIO/SP,3527603,BrasilAPI v2,brasilapi_ok,-21.555000,-47.704440,Luís Antônio,SP,within_poligono_ibge,aceito,2026-12-25T20:37:54-03:00
+14570970,especifico,BURITIZAL/SP,3508207,BrasilAPI v2,brasilapi_ok,-20.191110,-47.708330,Buritizal,SP,within_poligono_ibge,aceito,2026-12-25T20:37:57-03:00
+14781556,especifico,BARRETOS/SP,3505500,BrasilAPI v2,brasilapi_ok,-20.557220,-48.567780,Barretos,SP,within_poligono_ibge,aceito,2026-12-25T20:38:02-03:00
+14801309,especifico,ARARAQUARA/SP,3503208,BrasilAPI v2,brasilapi_ok,-21.794440,-48.175560,Araraquara,SP,within_poligono_ibge,aceito,2026-12-25T20:38:06-03:00
+16308524,especifico,PENAPOLIS/SP,3537305,BrasilAPI v2,brasilapi_ok,-21.419720,-50.077500,Penápolis,SP,within_poligono_ibge,aceito,2026-12-25T20:38:11-03:00
+17213352,especifico,JAÚ/SP,3525300,BrasilAPI v2,brasilapi_ok,-22.296390,-48.557780,Jaú,SP,within_poligono_ibge,aceito,2026-12-25T20:38:15-03:00
+18117570,especifico,VOTORANTIM/SP,3557006,BrasilAPI v2,brasilapi_ok,-23.546670,-47.437780,Votorantim,SP,within_poligono_ibge,aceito,2026-12-25T20:38:18-03:00
+18117630,especifico,VOTORANTIM/SP,3557006,BrasilAPI v2,brasilapi_ok,-23.578621,-47.461410,Votorantim,SP,within_poligono_ibge,aceito,2026-12-25T20:38:21-03:00
+18117710,especifico,VOTORANTIM/SP,3557006,BrasilAPI v2,brasilapi_ok,-23.579152,-47.459525,Votorantim,SP,within_poligono_ibge,aceito,2026-12-25T20:38:23-03:00
+18215740,especifico,ITAPETININGA/SP,3522307,BrasilAPI v2,brasilapi_http_404;nominatim_sem_retorno,,,,,,sinalizado_sem_coordenada,2026-12-25T20:38:31-03:00
+22780084,especifico,RIO DE JANEIRO/RJ,3304557,BrasilAPI v2,brasilapi_ok,-22.906420,-43.182230,Rio de Janeiro,RJ,within_poligono_ibge,aceito,2026-12-25T20:38:34-03:00
+23056620,especifico,RIO DE JANEIRO/RJ,3304557,BrasilAPI v2,brasilapi_ok,-22.906420,-43.182230,Rio de Janeiro,RJ,within_poligono_ibge,aceito,2026-12-25T20:38:38-03:00
+24130614,especifico,NITERÓI/RJ,3303302,BrasilAPI v2,brasilapi_ok,-22.880097,-43.078775,Niterói,RJ,within_poligono_ibge,aceito,2026-12-25T20:38:40-03:00
+24411005,especifico,SÃO GONÇALO/RJ,3304904,BrasilAPI v2,brasilapi_ok,-22.826940,-43.053890,São Gonçalo,RJ,within_poligono_ibge,aceito,2026-12-25T20:38:43-03:00
+25580352,especifico,SÃO JOÃO DE MERITI/RJ,3305109,BrasilAPI v2,brasilapi_http_404;nominatim_sem_retorno,,,,,,sinalizado_sem_coordenada,2026-12-25T20:38:48-03:00
+27288113,especifico,VOLTA REDONDA/RJ,3306305,BrasilAPI v2,brasilapi_ok,-22.523060,-44.104170,Volta Redonda,RJ,within_poligono_ibge,aceito,2026-12-25T20:38:54-03:00
+27333050,especifico,BARRA MANSA/RJ,3300407,BrasilAPI v2,brasilapi_ok,-22.544170,-44.171390,Barra Mansa,RJ,within_poligono_ibge,aceito,2026-12-25T20:38:57-03:00
+28633523,especifico,NOVA FRIBURGO/RJ,3303401,BrasilAPI v2,brasilapi_ok,-22.281940,-42.531110,Nova Friburgo,RJ,within_poligono_ibge,aceito,2026-12-25T20:38:59-03:00
+29141892,especifico,CARIACICA/ES,3201308,BrasilAPI v2,brasilapi_ok,-20.263890,-40.420000,Cariacica,ES,within_poligono_ibge,aceito,2026-12-25T20:39:03-03:00
+30627110,especifico,BELO HORIZONTE/MG,3106200,BrasilAPI v2,brasilapi_ok,-19.920830,-43.937780,Belo Horizonte,MG,within_poligono_ibge,aceito,2026-12-25T20:39:07-03:00
+30664470,especifico,BELO HORIZONTE/MG,3106200,BrasilAPI v2,brasilapi_ok,-19.920830,-43.937780,Belo Horizonte,MG,within_poligono_ibge,aceito,2026-12-25T20:39:11-03:00
+30668315,especifico,BELO HORIZONTE/MG,3106200,BrasilAPI v2,brasilapi_ok,-19.920830,-43.937780,Belo Horizonte,MG,within_poligono_ibge,aceito,2026-12-25T20:39:15-03:00
+32042530,especifico,CONTAGEM/MG,3118601,BrasilAPI v2,brasilapi_ok,-19.931670,-44.053610,Contagem,MG,within_poligono_ibge,aceito,2026-12-25T20:39:20-03:00
+34012280,especifico,NOVA LIMA/MG,3144805,BrasilAPI v2,brasilapi_ok,-19.985560,-43.846670,Nova Lima,MG,within_poligono_ibge,aceito,2026-12-25T20:39:24-03:00
+36060425,especifico,JUIZ DE FORA/MG,3136702,BrasilAPI v2,brasilapi_ok,-21.764170,-43.350280,Juiz de Fora,MG,within_poligono_ibge,aceito,2026-12-25T20:39:30-03:00
+37130970,especifico,ALFENAS/MG,3101607,BrasilAPI v2,brasilapi_ok,-21.429170,-45.947220,Alfenas,MG,within_poligono_ibge,aceito,2026-12-25T20:39:35-03:00
+40715392,especifico,SALVADOR/BA,2927408,BrasilAPI v2,brasilapi_ok,-12.975630,-38.490960,Salvador,BA,within_poligono_ibge,aceito,2026-12-25T20:39:40-03:00
+41219600,especifico,SALVADOR/BA,2927408,BrasilAPI v2,brasilapi_ok,-12.975630,-38.490960,Salvador,BA,within_poligono_ibge,aceito,2026-12-25T20:39:43-03:00
+41292005,especifico,SALVADOR/BA,2927408,BrasilAPI v2,brasilapi_ok,-12.975630,-38.490960,Salvador,BA,within_poligono_ibge,aceito,2026-12-25T20:39:47-03:00
+41310295,especifico,SALVADOR/BA,2927408,BrasilAPI v2,brasilapi_ok,-12.975630,-38.490960,Salvador,BA,within_poligono_ibge,aceito,2026-12-25T20:39:50-03:00
+41311262,especifico,SALVADOR/BA,2927408,BrasilAPI v2,brasilapi_ok,-12.975630,-38.490960,Salvador,BA,within_poligono_ibge,aceito,2026-12-25T20:39:53-03:00
+41339700,especifico,SALVADOR/BA,2927408,BrasilAPI v2,brasilapi_ok,-12.975630,-38.490960,Salvador,BA,within_poligono_ibge,aceito,2026-12-25T20:39:56-03:00
+41342155,especifico,SALVADOR/BA,2927408,BrasilAPI v2,brasilapi_ok,-12.975630,-38.490960,Salvador,BA,within_poligono_ibge,aceito,2026-12-25T20:39:59-03:00
+41343448,especifico,SALVADOR/BA,2927408,BrasilAPI v2,brasilapi_ok,-12.975630,-38.490960,Salvador,BA,within_poligono_ibge,aceito,2026-12-25T20:40:03-03:00
+41402090,especifico,SALVADOR/BA,2927408,BrasilAPI v2,brasilapi_ok,-12.975630,-38.490960,Salvador,BA,within_poligono_ibge,aceito,2026-12-25T20:40:06-03:00
+42806310,especifico,CAMAÇARI/BA,2905701,BrasilAPI v2,brasilapi_ok,-12.697500,-38.324170,Camaçari,BA,within_poligono_ibge,aceito,2026-12-25T20:40:09-03:00
+44042899,especifico,FEIRA DE SANTANA/BA,2910800,BrasilAPI v2,brasilapi_ok,-12.266670,-38.966670,Feira de Santana,BA,within_poligono_ibge,aceito,2026-12-25T20:40:12-03:00
+44095050,especifico,FEIRA DE SANTANA/BA,2910800,BrasilAPI v2,brasilapi_ok,-12.266670,-38.966670,Feira de Santana,BA,within_poligono_ibge,aceito,2026-12-25T20:40:15-03:00
+45006500,especifico,VITÓRIA DA CONQUISTA/BA,2933307,BrasilAPI v2,brasilapi_http_404;nominatim_sem_retorno,,,,,,sinalizado_sem_coordenada,2026-12-25T20:40:20-03:00
+45061708,especifico,VITÓRIA DA CONQUISTA/BA,2933307,BrasilAPI v2,brasilapi_ok,-14.866110,-40.839440,Vitória da Conquista,BA,within_poligono_ibge,aceito,2026-12-25T20:40:24-03:00
+45201460,especifico,JEQUIÉ/BA,2918001,BrasilAPI v2,brasilapi_http_404;nominatim_sem_retorno,,,,,,sinalizado_sem_coordenada,2026-12-25T20:40:28-03:00
+48107999,especifico,ALAGOINHAS/BA,2900702,BrasilAPI v2,brasilapi_http_404;nominatim_sem_retorno,,,,,,sinalizado_sem_coordenada,2026-12-25T20:40:31-03:00
+50731190,especifico,RECIFE/PE,2611606,BrasilAPI v2,brasilapi_ok,-8.053890,-34.881110,Recife,PE,within_poligono_ibge,aceito,2026-12-25T20:40:37-03:00
+51011400,especifico,RECIFE/PE,2611606,BrasilAPI v2,brasilapi_ok,-8.053890,-34.881110,Recife,PE,within_poligono_ibge,aceito,2026-12-25T20:40:40-03:00
+51011470,especifico,RECIFE/PE,2611606,BrasilAPI v2,brasilapi_ok,-8.053890,-34.881110,Recife,PE,within_poligono_ibge,aceito,2026-12-25T20:40:43-03:00
+52060310,especifico,RECIFE/PE,2611606,BrasilAPI v2,brasilapi_ok,-8.053890,-34.881110,Recife,PE,within_poligono_ibge,aceito,2026-12-25T20:40:46-03:00
+53270655,especifico,OLINDA/PE,2609600,BrasilAPI v2,brasilapi_ok,-8.008890,-34.855280,Olinda,PE,within_poligono_ibge,aceito,2026-12-25T20:40:51-03:00
+54762845,especifico,CAMARAGIBE/PE,2603454,BrasilAPI v2,brasilapi_ok,-8.021670,-34.981110,Camaragibe,PE,within_poligono_ibge,aceito,2026-12-25T20:40:55-03:00
+55150770,especifico,BELO JARDIM/PE,2601706,BrasilAPI v2,brasilapi_http_404;nominatim_sem_retorno,,,,,,sinalizado_sem_coordenada,2026-12-25T20:41:00-03:00
+55159899,especifico,BELO JARDIM/PE,2601706,BrasilAPI v2,brasilapi_ok,-8.335560,-36.424170,Belo Jardim,PE,within_poligono_ibge,aceito,2026-12-25T20:41:04-03:00
+55197899,especifico,SANTA CRUZ DO CAPIBARIBE/PE,2612505,BrasilAPI v2,brasilapi_ok,-7.957500,-36.204720,Santa Cruz do Capibaribe,PE,within_poligono_ibge,aceito,2026-12-25T20:41:08-03:00
+55602420,especifico,VITÓRIA DE SANTO ANTÃO/PE,2616407,BrasilAPI v2,brasilapi_ok,-8.118060,-35.291390,Vitória de Santo Antão,PE,within_poligono_ibge,aceito,2026-12-25T20:41:12-03:00
+57075440,especifico,MACEIÓ/AL,2704302,BrasilAPI v2,brasilapi_ok,-9.665830,-35.735280,Maceió,AL,within_poligono_ibge,aceito,2026-12-25T20:41:20-03:00
+57075720,especifico,MACEIÓ/AL,2704302,BrasilAPI v2,brasilapi_ok,-9.665830,-35.735280,Maceió,AL,within_poligono_ibge,aceito,2026-12-25T20:41:25-03:00
+58800040,especifico,SOUSA/PB,2516201,BrasilAPI v2,brasilapi_ok,-6.759170,-38.228060,Sousa,PB,within_poligono_ibge,aceito,2026-12-25T20:41:29-03:00
+59600970,especifico,MOSSORÓ/RN,2408003,BrasilAPI v2,brasilapi_ok,-5.187500,-37.344170,Mossoró,RN,within_poligono_ibge,aceito,2026-12-25T20:41:34-03:00
+59628501,especifico,MOSSORÓ/RN,2408003,BrasilAPI v2,brasilapi_ok,-5.187500,-37.344170,Mossoró,RN,within_poligono_ibge,aceito,2026-12-25T20:41:37-03:00
+60732553,especifico,FORTALEZA/CE,2304400,BrasilAPI v2,brasilapi_ok,-3.717220,-38.543060,Fortaleza,CE,within_poligono_ibge,aceito,2026-12-25T20:41:40-03:00
+60732555,especifico,FORTALEZA/CE,2304400,BrasilAPI v2,brasilapi_ok,-3.717220,-38.543060,Fortaleza,CE,within_poligono_ibge,aceito,2026-12-25T20:41:43-03:00
+60873595,especifico,FORTALEZA/CE,2304400,BrasilAPI v2,brasilapi_ok,-3.717220,-38.543060,Fortaleza,CE,within_poligono_ibge,aceito,2026-12-25T20:41:47-03:00
+60876670,especifico,FORTALEZA/CE,2304400,BrasilAPI v2,brasilapi_ok,-3.717220,-38.543060,Fortaleza,CE,within_poligono_ibge,aceito,2026-12-25T20:41:50-03:00
+61605780,especifico,CAUCAIA/CE,2303709,BrasilAPI v2,brasilapi_ok,-3.736110,-38.653060,Caucaia,CE,within_poligono_ibge,aceito,2026-12-25T20:41:55-03:00
+62887375,especifico,HORIZONTE/CE,2305233,BrasilAPI v2,brasilapi_ok,-4.098020,-38.486000,Horizonte,CE,within_poligono_ibge,aceito,2026-12-25T20:41:59-03:00
+64011565,especifico,TERESINA/PI,2211001,BrasilAPI v2,brasilapi_ok,-5.089170,-42.801940,Teresina,PI,within_poligono_ibge,aceito,2026-12-25T20:42:03-03:00
+64011866,especifico,TERESINA/PI,2211001,BrasilAPI v2,brasilapi_ok,-5.089170,-42.801940,Teresina,PI,within_poligono_ibge,aceito,2026-12-25T20:42:07-03:00
+64012075,especifico,TERESINA/PI,2211001,BrasilAPI v2,brasilapi_ok,-5.089170,-42.801940,Teresina,PI,within_poligono_ibge,aceito,2026-12-25T20:42:11-03:00
+64012827,especifico,TERESINA/PI,2211001,BrasilAPI v2,brasilapi_ok,-5.089170,-42.801940,Teresina,PI,within_poligono_ibge,aceito,2026-12-25T20:42:15-03:00
+64028425,especifico,TERESINA/PI,2211001,BrasilAPI v2,brasilapi_http_404;nominatim_sem_retorno,,,,,,sinalizado_sem_coordenada,2026-12-25T20:42:19-03:00
+64069100,especifico,TERESINA/PI,2211001,BrasilAPI v2,brasilapi_ok,-5.089170,-42.801940,Teresina,PI,within_poligono_ibge,aceito,2026-12-25T20:42:22-03:00
+64069120,especifico,TERESINA/PI,2211001,BrasilAPI v2,brasilapi_ok,-5.089170,-42.801940,Teresina,PI,within_poligono_ibge,aceito,2026-12-25T20:42:25-03:00
+65048180,especifico,SÃO LUÍS/MA,2111300,BrasilAPI v2,brasilapi_ok,-2.529720,-44.302780,São Luís,MA,within_poligono_ibge,aceito,2026-12-25T20:42:28-03:00
+65076590,especifico,SÃO LUÍS/MA,2111300,BrasilAPI v2,brasilapi_ok,-2.529720,-44.302780,São Luís,MA,within_poligono_ibge,aceito,2026-12-25T20:42:51-03:00
+65632298,especifico,TIMON/MA,2112209,BrasilAPI v2,brasilapi_ok,-5.094170,-42.836670,Timon,MA,within_poligono_ibge,aceito,2026-12-25T20:42:55-03:00
+67033210,especifico,ANANINDEUA/PA,1500800,BrasilAPI v2,brasilapi_ok,-1.365560,-48.372220,Ananindeua,PA,within_poligono_ibge,aceito,2026-12-25T20:42:59-03:00
+67146097,especifico,ANANINDEUA/PA,1500800,BrasilAPI v2,brasilapi_ok,-1.365560,-48.372220,Ananindeua,PA,within_poligono_ibge,aceito,2026-12-25T20:43:02-03:00
+68900001,especifico,MACAPÁ/AP,1600303,BrasilAPI v2,brasilapi_http_404;nominatim_sem_retorno,,,,,,sinalizado_sem_coordenada,2026-12-25T20:43:06-03:00
+68904800,especifico,MACAPÁ/AP,1600303,BrasilAPI v2,brasilapi_ok,0.038890,-51.066390,Macapá,AP,within_poligono_ibge,aceito,2026-12-25T20:43:10-03:00
+68906908,especifico,MACAPÁ/AP,1600303,BrasilAPI v2,brasilapi_http_404;nominatim_sem_retorno,,,,,,sinalizado_sem_coordenada,2026-12-25T20:43:15-03:00
+68909466,especifico,MACAPÁ/AP,1600303,BrasilAPI v2,brasilapi_ok,0.038890,-51.066390,Macapá,AP,within_poligono_ibge,aceito,2026-12-25T20:43:18-03:00
+69059550,especifico,MANAUS/AM,1302603,BrasilAPI v2,brasilapi_ok,-3.101940,-60.025000,Manaus,AM,within_poligono_ibge,aceito,2026-12-25T20:43:22-03:00
+69059559,especifico,MANAUS/AM,1302603,BrasilAPI v2,brasilapi_ok,-3.101940,-60.025000,Manaus,AM,within_poligono_ibge,aceito,2026-12-25T20:43:26-03:00
+69310715,especifico,BOA VISTA/RR,1400100,BrasilAPI v2,brasilapi_ok,2.819720,-60.673330,Boa Vista,RR,within_poligono_ibge,aceito,2026-12-25T20:43:29-03:00
+69310717,especifico,BOA VISTA/RR,1400100,BrasilAPI v2,brasilapi_ok,2.819720,-60.673330,Boa Vista,RR,within_poligono_ibge,aceito,2026-12-25T20:43:33-03:00
+69312095,especifico,BOA VISTA/RR,1400100,BrasilAPI v2,brasilapi_ok,2.819720,-60.673330,Boa Vista,RR,within_poligono_ibge,aceito,2026-12-25T20:43:36-03:00
+69312200,especifico,BOA VISTA/RR,1400100,BrasilAPI v2,brasilapi_ok,2.819720,-60.673330,Boa Vista,RR,within_poligono_ibge,aceito,2026-12-25T20:43:39-03:00
+69312358,especifico,BOA VISTA/RR,1400100,BrasilAPI v2,brasilapi_ok,2.819720,-60.673330,Boa Vista,RR,within_poligono_ibge,aceito,2026-12-25T20:43:43-03:00
+69312507,especifico,BOA VISTA/RR,1400100,BrasilAPI v2,brasilapi_ok,2.819720,-60.673330,Boa Vista,RR,within_poligono_ibge,aceito,2026-12-25T20:43:46-03:00
+69312525,especifico,BOA VISTA/RR,1400100,BrasilAPI v2,brasilapi_ok,2.819720,-60.673330,Boa Vista,RR,within_poligono_ibge,aceito,2026-12-25T20:43:49-03:00
+69312594,especifico,BOA VISTA/RR,1400100,BrasilAPI v2,brasilapi_ok,2.819720,-60.673330,Boa Vista,RR,within_poligono_ibge,aceito,2026-12-25T20:43:52-03:00
+69312650,especifico,BOA VISTA/RR,1400100,BrasilAPI v2,brasilapi_http_404;nominatim_sem_retorno,,,,,,sinalizado_sem_coordenada,2026-12-25T20:43:56-03:00
+69313006,especifico,BOA VISTA/RR,1400100,BrasilAPI v2,brasilapi_ok,2.819720,-60.673330,Boa Vista,RR,within_poligono_ibge,aceito,2026-12-25T20:43:59-03:00
+69313009,especifico,BOA VISTA/RR,1400100,BrasilAPI v2,brasilapi_http_404;nominatim_sem_retorno,,,,,,sinalizado_sem_coordenada,2026-12-25T20:44:03-03:00
+69313168,especifico,BOA VISTA/RR,1400100,BrasilAPI v2,brasilapi_ok,2.819720,-60.673330,Boa Vista,RR,within_poligono_ibge,aceito,2026-12-25T20:44:07-03:00
+69313284,especifico,BOA VISTA/RR,1400100,BrasilAPI v2,brasilapi_ok,2.819720,-60.673330,Boa Vista,RR,within_poligono_ibge,aceito,2026-12-25T20:44:11-03:00
+69314595,especifico,BOA VISTA/RR,1400100,BrasilAPI v2,brasilapi_ok,2.819720,-60.673330,Boa Vista,RR,within_poligono_ibge,aceito,2026-12-25T20:44:14-03:00
+69317386,especifico,BOA VISTA/RR,1400100,BrasilAPI v2,brasilapi_ok,2.819720,-60.673330,Boa Vista,RR,within_poligono_ibge,aceito,2026-12-25T20:44:18-03:00
+69317466,especifico,BOA VISTA/RR,1400100,BrasilAPI v2,brasilapi_ok,2.819720,-60.673330,Boa Vista,RR,within_poligono_ibge,aceito,2026-12-25T20:44:23-03:00
+69318037,especifico,BOA VISTA/RR,1400100,BrasilAPI v2,brasilapi_ok,2.819720,-60.673330,Boa Vista,RR,within_poligono_ibge,aceito,2026-12-25T20:44:28-03:00
+69318042,especifico,BOA VISTA/RR,1400100,BrasilAPI v2,brasilapi_ok,2.819720,-60.673330,Boa Vista,RR,within_poligono_ibge,aceito,2026-12-25T20:44:32-03:00
+69912290,especifico,RIO BRANCO/AC,1200401,BrasilAPI v2,brasilapi_ok,-9.974720,-67.810000,Rio Branco,AC,within_poligono_ibge,aceito,2026-12-25T20:44:37-03:00
+69922200,especifico,RIO BRANCO/AC,1200401,BrasilAPI v2,brasilapi_ok,-9.974720,-67.810000,Rio Branco,AC,within_poligono_ibge,aceito,2026-12-25T20:44:39-03:00
+71695060,especifico,BRASILIA/DF,5300108,BrasilAPI v2,brasilapi_ok,-15.779720,-47.929720,Brasília,DF,within_poligono_ibge,aceito,2026-12-25T20:44:43-03:00
+71695070,especifico,BRASILIA/DF,5300108,BrasilAPI v2,brasilapi_ok,-15.779720,-47.929720,Brasília,DF,within_poligono_ibge,aceito,2026-12-25T20:44:46-03:00
+71695073,especifico,BRASILIA/DF,5300108,BrasilAPI v2,brasilapi_ok,-15.779720,-47.929720,Brasília,DF,within_poligono_ibge,aceito,2026-12-25T20:44:50-03:00
+71695085,especifico,BRASILIA/DF,5300108,BrasilAPI v2,brasilapi_ok,-15.779720,-47.929720,Brasília,DF,within_poligono_ibge,aceito,2026-12-25T20:44:53-03:00
+71695094,especifico,BRASILIA/DF,5300108,BrasilAPI v2,brasilapi_ok,-15.779720,-47.929720,Brasília,DF,within_poligono_ibge,aceito,2026-12-25T20:44:56-03:00
+71695097,especifico,BRASILIA/DF,5300108,BrasilAPI v2,brasilapi_ok,-15.779720,-47.929720,Brasília,DF,within_poligono_ibge,aceito,2026-12-25T20:45:01-03:00
+73750330,especifico,PLANALTINA/GO,5217609,BrasilAPI v2,brasilapi_ok,-15.452780,-47.614170,Planaltina,GO,within_poligono_ibge,aceito,2026-12-25T20:45:13-03:00
+74968770,especifico,APARECIDA DE GOIÂNIA/GO,5201405,BrasilAPI v2,brasilapi_ok,-16.823330,-49.243890,Aparecida de Goiânia,GO,within_poligono_ibge,aceito,2026-12-25T20:45:17-03:00
+74976020,especifico,APARECIDA DE GOIÂNIA/GO,5201405,BrasilAPI v2,brasilapi_ok,-16.823330,-49.243890,Aparecida de Goiânia,GO,within_poligono_ibge,aceito,2026-12-25T20:45:20-03:00
+75701050,especifico,CATALÃO/GO,5205109,BrasilAPI v2,brasilapi_ok,-18.165830,-47.946390,Catalão,GO,within_poligono_ibge,aceito,2026-12-25T20:45:23-03:00
+76960150,especifico,CACOAL/RO,1100049,BrasilAPI v2,brasilapi_ok,-11.438610,-61.447220,Cacoal,RO,within_poligono_ibge,aceito,2026-12-25T20:45:28-03:00
+79013462,especifico,CAMPO GRANDE/MS,5002704,BrasilAPI v2,brasilapi_ok,-20.442780,-54.646390,Campo Grande,MS,within_poligono_ibge,aceito,2026-12-25T20:45:33-03:00
+79065900,especifico,CAMPO GRANDE/MS,5002704,BrasilAPI v2,brasilapi_ok,-20.442780,-54.646390,Campo Grande,MS,within_poligono_ibge,aceito,2026-12-25T20:45:36-03:00
+81770690,especifico,CURITIBA/PR,4106902,BrasilAPI v2,brasilapi_ok,-25.427780,-49.273060,Curitiba,PR,within_poligono_ibge,aceito,2026-12-25T20:45:39-03:00
+81935388,especifico,CURITIBA/PR,4106902,BrasilAPI v2,brasilapi_ok,-25.427780,-49.273060,Curitiba,PR,within_poligono_ibge,aceito,2026-12-25T20:45:42-03:00
+81935436,especifico,CURITIBA/PR,4106902,BrasilAPI v2,brasilapi_ok,-25.427780,-49.273060,Curitiba,PR,within_poligono_ibge,aceito,2026-12-25T20:45:45-03:00
+82720360,especifico,CURITIBA/PR,4106902,BrasilAPI v2,brasilapi_ok,-25.427780,-49.273060,Curitiba,PR,within_poligono_ibge,aceito,2026-12-25T20:45:48-03:00
+83055530,especifico,SÃO JOSÉ DOS PINHAIS/PR,4125506,BrasilAPI v2,brasilapi_ok,-25.530200,-49.208360,São José dos Pinhais,PR,within_poligono_ibge,aceito,2026-12-25T20:45:53-03:00
+83060090,especifico,SÃO JOSÉ DOS PINHAIS/PR,4125506,BrasilAPI v2,brasilapi_ok,-25.530200,-49.208360,São José dos Pinhais,PR,within_poligono_ibge,aceito,2026-12-25T20:45:56-03:00
+83090494,especifico,SÃO JOSÉ DOS PINHAIS/PR,4125506,BrasilAPI v2,brasilapi_ok,-25.530200,-49.208360,São José dos Pinhais,PR,within_poligono_ibge,aceito,2026-12-25T20:45:59-03:00
+83606185,especifico,CAMPO LARGO/PR,4104204,BrasilAPI v2,brasilapi_ok,-25.459550,-49.530140,Campo Largo,PR,within_poligono_ibge,aceito,2026-12-25T20:46:06-03:00
+84036460,especifico,PONTA GROSSA/PR,4119905,BrasilAPI v2,brasilapi_ok,-25.095000,-50.161940,Ponta Grossa,PR,within_poligono_ibge,aceito,2026-12-25T20:46:09-03:00
+84050210,especifico,PONTA GROSSA/PR,4119905,BrasilAPI v2,brasilapi_ok,-25.095000,-50.161940,Ponta Grossa,PR,within_poligono_ibge,aceito,2026-12-25T20:46:12-03:00
+85063030,especifico,GUARAPUAVA/PR,4109401,BrasilAPI v2,brasilapi_ok,-25.390480,-51.465410,Guarapuava,PR,within_poligono_ibge,aceito,2026-12-25T20:46:16-03:00
+85506593,especifico,PATO BRANCO/PR,4118501,BrasilAPI v2,brasilapi_ok,-26.228610,-52.670560,Pato Branco,PR,within_poligono_ibge,aceito,2026-12-25T20:46:20-03:00
+85601030,especifico,FRANCISCO BELTRÃO/PR,4108403,BrasilAPI v2,brasilapi_ok,-26.081110,-53.055000,Francisco Beltrão,PR,within_poligono_ibge,aceito,2026-12-25T20:46:24-03:00
+86044645,especifico,LONDRINA/PR,4113700,BrasilAPI v2,brasilapi_ok,-23.310280,-51.162780,Londrina,PR,within_poligono_ibge,aceito,2026-12-25T20:46:28-03:00
+86077080,especifico,LONDRINA/PR,4113700,BrasilAPI v2,brasilapi_ok,-23.310280,-51.162780,Londrina,PR,within_poligono_ibge,aceito,2026-12-25T20:46:31-03:00
+86188760,especifico,CAMBÉ/PR,4103701,BrasilAPI v2,brasilapi_ok,-23.275830,-51.278330,Cambé,PR,within_poligono_ibge,aceito,2026-12-25T20:46:34-03:00
+87103278,especifico,MARINGÁ/PR,4115200,BrasilAPI v2,brasilapi_ok,-23.425280,-51.938610,Maringá,PR,within_poligono_ibge,aceito,2026-12-25T20:46:38-03:00
+87105013,especifico,MARINGÁ/PR,4115200,BrasilAPI v2,brasilapi_ok,-23.425280,-51.938610,Maringá,PR,within_poligono_ibge,aceito,2026-12-25T20:46:43-03:00
+87307002,especifico,CAMPO MOURÃO/PR,4104303,BrasilAPI v2,brasilapi_ok,-24.043090,-52.379290,Campo Mourão,PR,within_poligono_ibge,aceito,2026-12-25T20:46:47-03:00
+88135338,especifico,PALHOÇA/SC,4211900,BrasilAPI v2,brasilapi_ok,-27.645280,-48.667780,Palhoça,SC,within_poligono_ibge,aceito,2026-12-25T20:46:51-03:00
+88161516,especifico,BIGUAÇU/SC,4202305,BrasilAPI v2,brasilapi_ok,-27.494170,-48.655560,Biguaçu,SC,within_poligono_ibge,aceito,2026-12-25T20:46:55-03:00
+88345668,especifico,CAMBORIU/SC,4203204,BrasilAPI v2,brasilapi_ok,-27.025280,-48.654440,Camboriú,SC,within_poligono_ibge,aceito,2026-12-25T20:46:59-03:00
+88345729,especifico,CAMBORIU/SC,4203204,BrasilAPI v2,brasilapi_ok,-27.025280,-48.654440,Camboriú,SC,within_poligono_ibge,aceito,2026-12-25T20:47:02-03:00
+88906690,especifico,ARARANGUÁ/SC,4201406,BrasilAPI v2,brasilapi_ok,-28.935750,-49.495380,Araranguá,SC,within_poligono_ibge,aceito,2026-12-25T20:47:07-03:00
+91250254,especifico,PORTO ALEGRE/RS,4314902,BrasilAPI v2,brasilapi_ok,-30.032830,-51.230190,Porto Alegre,RS,within_poligono_ibge,aceito,2026-12-25T20:47:11-03:00
+91790788,especifico,PORTO ALEGRE/RS,4314902,BrasilAPI v2,brasilapi_ok,-30.032830,-51.230190,Porto Alegre,RS,within_poligono_ibge,aceito,2026-12-25T20:47:15-03:00
+92035750,especifico,CANOAS/RS,4304606,BrasilAPI v2,brasilapi_ok,-29.917780,-51.183610,Canoas,RS,within_poligono_ibge,aceito,2026-12-25T20:47:19-03:00
+93010290,especifico,SÃO LEOPOLDO/RS,4318705,BrasilAPI v2,brasilapi_ok,-29.760280,-51.147220,São Leopoldo,RS,within_poligono_ibge,aceito,2026-12-25T20:47:23-03:00
+93037592,especifico,SÃO LEOPOLDO/RS,4318705,BrasilAPI v2,brasilapi_ok,-29.760280,-51.147220,São Leopoldo,RS,within_poligono_ibge,aceito,2026-12-25T20:47:26-03:00
+93544360,especifico,NOVO HAMBURGO/RS,4313409,BrasilAPI v2,brasilapi_ok,-29.678330,-51.130560,Novo Hamburgo,RS,within_poligono_ibge,aceito,2026-12-25T20:47:30-03:00
+94510030,especifico,VIAMÃO/RS,4323002,BrasilAPI v2,brasilapi_ok,-30.081110,-51.023330,Viamão,RS,within_poligono_ibge,aceito,2026-12-25T20:47:35-03:00
+96070370,especifico,PELOTAS/RS,4314407,BrasilAPI v2,brasilapi_ok,-31.769970,-52.341010,Pelotas,RS,within_poligono_ibge,aceito,2026-12-25T20:47:36-03:00
+96214400,especifico,RIO GRANDE/RS,4315602,BrasilAPI v2,brasilapi_ok,-32.035000,-52.098610,Rio Grande,RS,fora_poligono_ibge,sinalizado_fora_municipio,2026-12-25T20:47:42-03:00
+96408750,especifico,BAGE/RS,4301602,BrasilAPI v2,brasilapi_ok,-31.331390,-54.106940,Bagé,RS,within_poligono_ibge,aceito,2026-12-25T20:47:47-03:00
+65930000,generico_localidade,AÇAILÂNDIA/MA,2100055,BrasilAPI v2,brasilapi_ok,-4.946670,-47.504720,Açailândia,MA,within_poligono_ibge,aceito,2026-12-25T20:47:51-03:00
+65900000,generico_localidade,IMPERATRIZ/MA,2105302,Nominatim (OpenStreetMap),nominatim_ok,-5.497275,-47.447730,Imperatriz,Maranhão,within_poligono_ibge,aceito,2026-12-25T20:47:55-03:00
+79935000,generico_localidade,SETE QUEDAS/MS,5007703,BrasilAPI v2,brasilapi_ok,-23.970280,-55.035560,Sete Quedas,MS,within_poligono_ibge,aceito,2026-12-25T20:47:59-03:00
+56460000,generico_localidade,PETROLÂNDIA/PE,2611002,BrasilAPI v2,brasilapi_ok,-8.979170,-38.219440,Petrolândia,PE,within_poligono_ibge,aceito,2026-12-25T20:48:02-03:00
+68555000,generico_localidade,XINGUARA/PA,1508407,BrasilAPI v2,brasilapi_http_404;nominatim_sem_retorno,,,,,,sinalizado_sem_coordenada,2026-12-25T20:48:05-03:00
+48900000,generico_localidade,JUAZEIRO/BA,2918407,BrasilAPI v2,brasilapi_http_404;nominatim_sem_retorno,,,,,,sinalizado_sem_coordenada,2026-12-25T20:48:09-03:00
+03584000,generico_localidade,SÃO PAULO/SP,3550308,BrasilAPI v2,brasilapi_ok,-23.547500,-46.636110,São Paulo,SP,within_poligono_ibge,aceito,2026-12-25T20:48:12-03:00
+06150000,generico_localidade,OSASCO/SP,3534401,BrasilAPI v2,brasilapi_ok,-23.532500,-46.791670,Osasco,SP,within_poligono_ibge,aceito,2026-12-25T20:48:16-03:00
+13260000,generico_localidade,MORUNGABA/SP,3532009,BrasilAPI v2,brasilapi_ok,-22.879140,-46.795750,Morungaba,SP,within_poligono_ibge,aceito,2026-12-25T20:48:21-03:00
+14640000,generico_localidade,MORRO AGUDO/SP,3531902,BrasilAPI v2,brasilapi_ok,-22.635030,-46.778890,Morro Agudo,SP,fora_poligono_ibge,sinalizado_fora_municipio,2026-12-25T20:48:27-03:00
+17800000,generico_localidade,ADAMANTINA/SP,3500105,BrasilAPI v2,brasilapi_ok,-21.685280,-51.072500,Adamantina,SP,within_poligono_ibge,aceito,2026-12-25T20:48:31-03:00
+41402000,generico_localidade,SALVADOR/BA,2927408,BrasilAPI v2,brasilapi_ok,-12.975630,-38.490960,Salvador,BA,within_poligono_ibge,aceito,2026-12-25T20:48:34-03:00
+44330000,generico_localidade,SÃO GONÇALO DOS CAMPOS/BA,2929305,BrasilAPI v2,brasilapi_ok,-12.433940,-38.950570,São Gonçalo dos Campos,BA,within_poligono_ibge,aceito,2026-12-25T20:48:38-03:00
+45350000,generico_localidade,ITIRUÇU/BA,2916906,BrasilAPI v2,brasilapi_ok,-13.531670,-40.150280,Itiruçu,BA,within_poligono_ibge,aceito,2026-12-25T20:48:42-03:00
+47100000,generico_localidade,BARRA/BA,2902708,BrasilAPI v2,brasilapi_ok,-11.089440,-43.141670,Barra,BA,within_poligono_ibge,aceito,2026-12-25T20:48:46-03:00
+55825000,generico_localidade,PAUDALHO/PE,2610608,BrasilAPI v2,brasilapi_ok,-7.896670,-35.179720,Paudalho,PE,within_poligono_ibge,aceito,2026-12-25T20:48:51-03:00
+59600000,generico_localidade,MOSSORÓ/RN,2408003,Nominatim (OpenStreetMap),nominatim_ok,-5.191664,-37.359686,Mossoró,Rio Grande do Norte,within_poligono_ibge,aceito,2026-12-25T20:48:55-03:00
+65390000,generico_localidade,SANTA LUZIA/MA,2110005,BrasilAPI v2,brasilapi_ok,-3.963330,-45.658330,Santa Luzia,MA,within_poligono_ibge,aceito,2026-12-25T20:48:59-03:00
+65415000,generico_localidade,COROATÁ/MA,2103604,BrasilAPI v2,brasilapi_ok,-4.130000,-44.124170,Coroatá,MA,within_poligono_ibge,aceito,2026-12-25T20:49:03-03:00
+67200000,generico_localidade,MARITUBA/PA,1504422,Nominatim (OpenStreetMap),nominatim_ok,-1.362671,-48.329355,Marituba,Pará,within_poligono_ibge,aceito,2026-12-25T20:49:08-03:00
+68590000,generico_localidade,JACUNDÁ/PA,1503804,BrasilAPI v2,brasilapi_ok,-4.446960,-49.115560,Jacundá,PA,within_poligono_ibge,aceito,2026-12-25T20:49:10-03:00
+68740000,generico_localidade,CASTANHAL/PA,1502400,Nominatim (OpenStreetMap),nominatim_ok,-1.289643,-47.981229,Castanhal,Pará,within_poligono_ibge,aceito,2026-12-25T20:49:15-03:00
+68780000,generico_localidade,VIGIA/PA,1508209,BrasilAPI v2,brasilapi_ok,-0.858330,-48.141670,Vigia,PA,within_poligono_ibge,aceito,2026-12-25T20:49:40-03:00
+75900000,generico_localidade,RIO VERDE/GO,5218805,BrasilAPI v2,brasilapi_http_404;nominatim_sem_retorno,,,,,,sinalizado_sem_coordenada,2026-12-25T20:49:44-03:00
+79150000,generico_localidade,MARACAJU/MS,5005400,BrasilAPI v2,brasilapi_ok,-21.614440,-55.168330,Maracaju,MS,within_poligono_ibge,aceito,2026-12-25T20:49:48-03:00
+79995000,generico_localidade,CORONEL SAPUCAIA/MS,5003157,BrasilAPI v2,brasilapi_ok,-23.273460,-55.531350,Coronel Sapucaia,MS,within_poligono_ibge,aceito,2026-12-25T20:49:52-03:00
+86350000,generico_localidade,SANTA MARIANA/PR,4123907,BrasilAPI v2,brasilapi_ok,-23.150830,-50.518610,Santa Mariana,PR,within_poligono_ibge,aceito,2026-12-25T20:49:56-03:00
+86635000,generico_localidade,LUPIONÓPOLIS/PR,4113809,BrasilAPI v2,brasilapi_ok,-22.755280,-51.657220,Lupionópolis,PR,within_poligono_ibge,aceito,2026-12-25T20:49:58-03:00
+89110000,generico_localidade,GASPAR/SC,4205902,Nominatim (OpenStreetMap),nominatim_ok,-26.902237,-48.964848,Gaspar,Santa Catarina,within_poligono_ibge,aceito,2026-12-25T20:50:08-03:00
+02807000,generico_localidade,SÃO PAULO/SP,3550308,BrasilAPI v2,brasilapi_ok,-23.547500,-46.636110,São Paulo,SP,within_poligono_ibge,aceito,2026-12-25T20:50:11-03:00
+08022000,generico_localidade,SÃO PAULO/SP,3550308,BrasilAPI v2,brasilapi_ok,-23.547500,-46.636110,São Paulo,SP,within_poligono_ibge,aceito,2026-12-25T20:50:14-03:00
+08121000,generico_localidade,SÃO PAULO/SP,3550308,BrasilAPI v2,brasilapi_ok,-23.547500,-46.636110,São Paulo,SP,within_poligono_ibge,aceito,2026-12-25T20:50:17-03:00
+13184000,generico_localidade,HORTOLÂNDIA/SP,3519071,BrasilAPI v2,brasilapi_ok,-22.858330,-47.220000,Hortolândia,SP,within_poligono_ibge,aceito,2026-12-25T20:50:20-03:00
+14115000,generico_localidade,GUATAPARÁ/SP,3518859,BrasilAPI v2,brasilapi_ok,-21.496080,-48.034910,Guatapará,SP,within_poligono_ibge,aceito,2026-12-25T20:50:24-03:00
+14935000,generico_localidade,TRABIJU/SP,3554755,BrasilAPI v2,brasilapi_ok,-22.041670,-48.335560,Trabiju,SP,within_poligono_ibge,aceito,2026-12-25T20:50:26-03:00
+15000000,generico_localidade,SÃO JOSÉ DO RIO PRETO/SP,3549805,BrasilAPI v2,brasilapi_http_404;nominatim_sem_retorno,,,,,,sinalizado_sem_coordenada,2026-12-25T20:50:30-03:00
+15570000,generico_localidade,CARDOSO/SP,3510708,BrasilAPI v2,brasilapi_ok,-20.081940,-49.914170,Cardoso,SP,within_poligono_ibge,aceito,2026-12-25T20:50:34-03:00
+15690000,generico_localidade,INDIAPORÃ/SP,3520707,BrasilAPI v2,brasilapi_ok,-19.980000,-50.289720,Indiaporã,SP,within_poligono_ibge,aceito,2026-12-25T20:50:40-03:00
+16130000,generico_localidade,SANTO ANTÔNIO DO ARACANGUÁ/SP,3548054,BrasilAPI v2,brasilapi_ok,-20.936670,-50.495560,Santo Antônio do Aracanguá,SP,within_poligono_ibge,aceito,2026-12-25T20:50:45-03:00
+16250000,generico_localidade,CLEMENTINA/SP,3511904,BrasilAPI v2,brasilapi_ok,-21.559720,-50.449170,Clementina,SP,within_poligono_ibge,aceito,2026-12-25T20:50:49-03:00
+19180000,generico_localidade,ALFREDO MARCONDES/SP,3500808,BrasilAPI v2,brasilapi_ok,-21.955280,-51.412780,Alfredo Marcondes,SP,within_poligono_ibge,aceito,2026-12-25T20:50:54-03:00
+19500000,generico_localidade,MARTINÓPOLIS/SP,3529203,BrasilAPI v2,brasilapi_ok,-22.145830,-51.170830,Martinópolis,SP,within_poligono_ibge,aceito,2026-12-25T20:50:59-03:00
+19820000,generico_localidade,TARUMÃ/SP,3553955,BrasilAPI v2,brasilapi_ok,-22.746670,-50.577220,Tarumã,SP,within_poligono_ibge,aceito,2026-12-25T20:51:04-03:00
+24140000,generico_localidade,NITERÓI/RJ,3303302,BrasilAPI v2,brasilapi_ok,-22.883330,-43.103610,Niterói,RJ,within_poligono_ibge,aceito,2026-12-25T20:51:09-03:00
+25887000,generico_localidade,SAPUCAIA/RJ,3305406,BrasilAPI v2,brasilapi_ok,-21.995000,-42.914440,Sapucaia,RJ,within_poligono_ibge,aceito,2026-12-25T20:51:13-03:00
+28660000,generico_localidade,BOM JARDIM/RJ,3300506,BrasilAPI v2,brasilapi_ok,-22.151940,-42.419440,Bom Jardim,RJ,within_poligono_ibge,aceito,2026-12-25T20:51:17-03:00
+28685000,generico_localidade,CACHOEIRAS DE MACACU/RJ,3300803,BrasilAPI v2,brasilapi_ok,-22.462500,-42.653060,Cachoeiras de Macacu,RJ,within_poligono_ibge,aceito,2026-12-25T20:51:21-03:00
+28695000,generico_localidade,CACHOEIRAS DE MACACU/RJ,3300803,BrasilAPI v2,brasilapi_ok,-22.462500,-42.653060,Cachoeiras de Macacu,RJ,within_poligono_ibge,aceito,2026-12-25T20:51:24-03:00
+29950000,generico_localidade,JAGUARÉ/ES,3203056,BrasilAPI v2,brasilapi_ok,-18.905560,-40.076110,Jaguaré,ES,within_poligono_ibge,aceito,2026-12-25T20:51:32-03:00
+36530000,generico_localidade,SÃO GERALDO/MG,3161502,BrasilAPI v2,brasilapi_ok,-20.924160,-42.834620,São Geraldo,MG,within_poligono_ibge,aceito,2026-12-25T20:51:36-03:00
+36546000,generico_localidade,DIVINÉSIA/MG,3121902,BrasilAPI v2,brasilapi_ok,-20.990400,-43.003610,Divinésia,MG,within_poligono_ibge,aceito,2026-12-25T20:51:38-03:00
+37980000,generico_localidade,CÁSSIA/MG,3115102,BrasilAPI v2,brasilapi_ok,-20.583060,-46.921940,Cássia,MG,within_poligono_ibge,aceito,2026-12-25T20:51:42-03:00
+39205000,generico_localidade,TRÊS MARIAS/MG,3169356,BrasilAPI v2,brasilapi_ok,-18.206390,-45.241670,Três Marias,MG,within_poligono_ibge,aceito,2026-12-25T20:51:47-03:00
+44500000,generico_localidade,CASTRO ALVES/BA,2907301,BrasilAPI v2,brasilapi_ok,-12.765560,-39.428330,Castro Alves,BA,within_poligono_ibge,aceito,2026-12-25T20:51:55-03:00
+45300000,generico_localidade,AMARGOSA/BA,2901007,BrasilAPI v2,brasilapi_ok,-13.030280,-39.604720,Amargosa,BA,within_poligono_ibge,aceito,2026-12-25T20:52:00-03:00
+46825000,generico_localidade,LAJEDINHO/BA,2919009,BrasilAPI v2,brasilapi_ok,-12.355830,-40.905560,Lajedinho,BA,within_poligono_ibge,aceito,2026-12-25T20:52:04-03:00
+48610000,generico_localidade,PAULO AFONSO/BA,2924009,BrasilAPI v2,brasilapi_ok,-9.338060,-38.254720,Glória,BA,fora_poligono_ibge,sinalizado_fora_municipio,2026-12-25T20:52:07-03:00
+49360000,generico_localidade,BOQUIM/SE,2800670,BrasilAPI v2,brasilapi_ok,-11.146940,-37.620560,Boquim,SE,within_poligono_ibge,aceito,2026-12-25T20:52:11-03:00
+53400000,generico_localidade,PAULISTA/PE,2610707,Nominatim (OpenStreetMap),nominatim_ok,-7.939148,-34.906725,Paulista,Pernambuco,within_poligono_ibge,aceito,2026-12-25T20:52:16-03:00
+55000000,generico_localidade,CARUARU/PE,2604106,Nominatim (OpenStreetMap),nominatim_ok,-8.094800,-36.024549,Caruaru,Pernambuco,within_poligono_ibge,aceito,2026-12-25T20:52:21-03:00
+55018000,generico_localidade,CARUARU/PE,2604106,BrasilAPI v2,brasilapi_ok,-8.283330,-35.976110,Caruaru,PE,within_poligono_ibge,aceito,2026-12-25T20:52:24-03:00
+55520000,generico_localidade,RIBEIRÃO/PE,2611804,BrasilAPI v2,brasilapi_ok,-8.514440,-35.377780,Ribeirão,PE,within_poligono_ibge,aceito,2026-12-25T20:52:28-03:00
+59300000,generico_localidade,CAICO/RN,2402006,BrasilAPI v2,brasilapi_ok,-6.458330,-37.097780,Caicó,RN,within_poligono_ibge,aceito,2026-12-25T20:52:34-03:00
+59380000,generico_localidade,CURRAIS NOVOS/RN,2403103,BrasilAPI v2,brasilapi_ok,-6.260830,-36.517780,Currais Novos,RN,within_poligono_ibge,aceito,2026-12-25T20:52:38-03:00
+62580000,generico_localidade,ACARAÚ/CE,2300200,BrasilAPI v2,brasilapi_ok,-2.885560,-40.120000,Acaraú,CE,within_poligono_ibge,aceito,2026-12-25T20:52:42-03:00
+62875000,generico_localidade,CHOROZINHO/CE,2303956,BrasilAPI v2,brasilapi_ok,-4.300280,-38.497780,Chorozinho,CE,within_poligono_ibge,aceito,2026-12-25T20:52:46-03:00
+64265000,generico_localidade,BRASILEIRA/PI,2201960,BrasilAPI v2,brasilapi_ok,-4.130440,-41.782280,Brasileira,PI,within_poligono_ibge,aceito,2026-12-25T20:52:49-03:00
+65633000,generico_localidade,TIMON/MA,2112209,BrasilAPI v2,brasilapi_http_404;nominatim_sem_retorno,,,,,,sinalizado_sem_coordenada,2026-12-25T20:52:54-03:00
+68473000,generico_localidade,NOVO REPARTIMENTO/PA,1505064,BrasilAPI v2,brasilapi_ok,-4.250360,-49.946290,Novo Repartimento,PA,within_poligono_ibge,aceito,2026-12-25T20:52:58-03:00
+68550000,generico_localidade,REDENÇÃO/PA,1506138,BrasilAPI v2,brasilapi_http_404;nominatim_sem_retorno,,,,,,sinalizado_sem_coordenada,2026-12-25T20:53:02-03:00
+68580000,generico_localidade,ITUPIRANGA/PA,1503705,BrasilAPI v2,brasilapi_ok,-5.134720,-49.326670,Itupiranga,PA,within_poligono_ibge,aceito,2026-12-25T20:53:04-03:00
+68625000,generico_localidade,PARAGOMINAS/PA,1505502,BrasilAPI v2,brasilapi_http_404;nominatim_sem_retorno,,,,,,sinalizado_sem_coordenada,2026-12-25T20:53:07-03:00
+68633000,generico_localidade,DOM ELISEU/PA,1502939,BrasilAPI v2,brasilapi_ok,-4.296710,-47.552180,Dom Eliseu,PA,within_poligono_ibge,aceito,2026-12-25T20:53:11-03:00
+68743000,generico_localidade,CASTANHAL/PA,1502400,BrasilAPI v2,brasilapi_ok,-1.293890,-47.926390,Castanhal,PA,within_poligono_ibge,aceito,2026-12-25T20:53:15-03:00
+68900000,generico_localidade,MACAPÁ/AP,1600303,Nominatim (OpenStreetMap),nominatim_ok,0.031805,-51.093215,Macapá,Amapá,within_poligono_ibge,aceito,2026-12-25T20:53:17-03:00
+77270000,generico_localidade,PALMAS/TO,1721000,BrasilAPI v2,brasilapi_http_404;nominatim_sem_retorno,,,,,,sinalizado_sem_coordenada,2026-12-25T20:53:21-03:00
+77848000,generico_localidade,SANTA FÉ DO ARAGUAIA/TO,1718865,BrasilAPI v2,brasilapi_ok,-7.155830,-48.702780,Santa Fé do Araguaia,TO,within_poligono_ibge,aceito,2026-12-25T20:53:29-03:00
+77908000,generico_localidade,AGUIARNÓPOLIS/TO,1700301,BrasilAPI v2,brasilapi_ok,-6.562500,-47.466390,Aguiarnópolis,TO,within_poligono_ibge,aceito,2026-12-25T20:53:33-03:00
+79034000,generico_localidade,CAMPO GRANDE/MS,5002704,BrasilAPI v2,brasilapi_ok,-20.442780,-54.646390,Campo Grande,MS,within_poligono_ibge,aceito,2026-12-25T20:53:36-03:00
+79170000,generico_localidade,SIDROLÂNDIA/MS,5007901,BrasilAPI v2,brasilapi_ok,-20.931940,-54.961390,Sidrolândia,MS,within_poligono_ibge,aceito,2026-12-25T20:53:40-03:00
+79200000,generico_localidade,AQUIDAUANA/MS,5001102,BrasilAPI v2,brasilapi_ok,-20.471110,-55.787220,Aquidauana,MS,within_poligono_ibge,aceito,2026-12-25T20:53:44-03:00
+79210000,generico_localidade,ANASTÁCIO/MS,5000708,BrasilAPI v2,brasilapi_ok,-20.483610,-55.806940,Anastácio,MS,within_poligono_ibge,aceito,2026-12-25T20:53:48-03:00
+79800000,generico_localidade,DOURADOS/MS,5003702,Nominatim (OpenStreetMap),nominatim_ok,-22.131357,-54.614777,Dourados,Mato Grosso do Sul,within_poligono_ibge,aceito,2026-12-25T20:53:55-03:00
+79900000,generico_localidade,PONTA PORÃ/MS,5006606,Nominatim (OpenStreetMap),nominatim_ok,-20.883597,-55.401433,Anastácio,Mato Grosso do Sul,fora_poligono_ibge,sinalizado_fora_municipio,2026-12-25T20:53:59-03:00
+79940000,generico_localidade,CAARAPÓ/MS,5002407,BrasilAPI v2,brasilapi_ok,-22.634170,-54.822220,Caarapó,MS,within_poligono_ibge,aceito,2026-12-25T20:54:23-03:00
+84660000,generico_localidade,GENERAL CARNEIRO/PR,4108502,BrasilAPI v2,brasilapi_ok,-26.427500,-51.315560,General Carneiro,PR,within_poligono_ibge,aceito,2026-12-25T20:54:27-03:00
+85520000,generico_localidade,VITORINO/PR,4128708,BrasilAPI v2,brasilapi_ok,-26.265060,-52.780680,Vitorino,PR,within_poligono_ibge,aceito,2026-12-25T20:54:30-03:00
+85530000,generico_localidade,CLEVELÂNDIA/PR,4105706,BrasilAPI v2,brasilapi_ok,-26.404710,-52.351060,Clevelândia,PR,within_poligono_ibge,aceito,2026-12-25T20:54:35-03:00
+85550000,generico_localidade,CORONEL VIVIDA/PR,4106506,BrasilAPI v2,brasilapi_ok,-25.979720,-52.567780,Coronel Vivida,PR,within_poligono_ibge,aceito,2026-12-25T20:54:39-03:00
+86618000,generico_localidade,PRADO FERREIRA/PR,4120333,BrasilAPI v2,brasilapi_ok,-23.039440,-51.442220,Prado Ferreira,PR,within_poligono_ibge,aceito,2026-12-25T20:54:44-03:00
+86996000,generico_localidade,MARIALVA/PR,4114807,BrasilAPI v2,brasilapi_ok,-23.485000,-51.791670,Marialva,PR,within_poligono_ibge,aceito,2026-12-25T20:54:49-03:00
+87345000,generico_localidade,CAMPINA DA LAGOA/PR,4103909,BrasilAPI v2,brasilapi_ok,-24.591670,-52.798890,Campina da Lagoa,PR,within_poligono_ibge,aceito,2026-12-25T20:54:53-03:00
+87960000,generico_localidade,MARILENA/PR,4115002,BrasilAPI v2,brasilapi_ok,-22.735830,-53.040000,Marilena,PR,within_poligono_ibge,aceito,2026-12-25T20:54:57-03:00
+88230000,generico_localidade,CANELINHA/SC,4203709,BrasilAPI v2,brasilapi_ok,-27.265000,-48.767780,Canelinha,SC,within_poligono_ibge,aceito,2026-12-25T20:54:59-03:00
+88730000,generico_localidade,SÃO LUDGERO/SC,4217006,BrasilAPI v2,brasilapi_ok,-28.325830,-49.176670,São Ludgero,SC,within_poligono_ibge,aceito,2026-12-25T20:55:03-03:00
+88780000,generico_localidade,IMBITUBA/SC,4207304,BrasilAPI v2,brasilapi_ok,-28.240000,-48.670280,Imbituba,SC,within_poligono_ibge,aceito,2026-12-25T20:55:07-03:00
+88790000,generico_localidade,LAGUNA/SC,4209409,BrasilAPI v2,brasilapi_ok,-28.482500,-48.780830,Laguna,SC,within_poligono_ibge,aceito,2026-12-25T20:55:11-03:00
+88840000,generico_localidade,URUSSANGA/SC,4219002,BrasilAPI v2,brasilapi_ok,-28.517780,-49.320830,Urussanga,SC,within_poligono_ibge,aceito,2026-12-25T20:55:15-03:00
+89070000,generico_localidade,BLUMENAU/SC,4202404,BrasilAPI v2,brasilapi_ok,-26.919440,-49.066110,Blumenau,SC,within_poligono_ibge,aceito,2026-12-25T20:55:20-03:00
+89620000,generico_localidade,CAMPOS NOVOS/SC,4203600,BrasilAPI v2,brasilapi_ok,-27.401670,-51.225000,Campos Novos,SC,within_poligono_ibge,aceito,2026-12-25T20:55:24-03:00
+89835000,generico_localidade,SÃO DOMINGOS/SC,4216107,BrasilAPI v2,brasilapi_ok,-26.558060,-52.531670,São Domingos,SC,within_poligono_ibge,aceito,2026-12-25T20:55:28-03:00
+89870000,generico_localidade,PINHALZINHO/SC,4212908,BrasilAPI v2,brasilapi_ok,-26.848060,-52.991940,Pinhalzinho,SC,within_poligono_ibge,aceito,2026-12-25T20:55:35-03:00
+95270000,generico_localidade,FLORES DA CUNHA/RS,4308201,BrasilAPI v2,brasilapi_ok,-29.028890,-51.181670,Flores da Cunha,RS,within_poligono_ibge,aceito,2026-12-25T20:55:42-03:00
+95690000,generico_localidade,ROLANTE/RS,4316006,BrasilAPI v2,brasilapi_ok,-29.650560,-50.575830,Rolante,RS,within_poligono_ibge,aceito,2026-12-25T20:55:46-03:00
+97560000,generico_localidade,QUARAÍ/RS,4315305,BrasilAPI v2,brasilapi_ok,-30.387500,-56.451390,Quaraí,RS,within_poligono_ibge,aceito,2026-12-25T20:55:49-03:00
+97900000,generico_localidade,CERRO LARGO/RS,4305207,BrasilAPI v2,brasilapi_ok,-28.148610,-54.738060,Cerro Largo,RS,within_poligono_ibge,aceito,2026-12-25T20:55:53-03:00
+98480000,generico_localidade,ALPESTRE/RS,4300505,BrasilAPI v2,brasilapi_ok,-27.248890,-53.035000,Alpestre,RS,within_poligono_ibge,aceito,2026-12-25T20:55:57-03:00
+98760000,generico_localidade,CHIAPETTA/RS,4305405,BrasilAPI v2,brasilapi_ok,-27.922780,-53.941390,Chiapetta,RS,within_poligono_ibge,aceito,2026-12-25T20:56:01-03:00
+98910000,generico_localidade,TRÊS DE MAIO/RS,4321808,BrasilAPI v2,brasilapi_ok,-27.773330,-54.240000,Três de Maio,RS,within_poligono_ibge,aceito,2026-12-25T20:56:06-03:00
+99200000,generico_localidade,GUAPORÉ/RS,4309407,BrasilAPI v2,brasilapi_ok,-28.845560,-51.890280,Guaporé,RS,within_poligono_ibge,aceito,2026-12-25T20:56:10-03:00
+99400000,generico_localidade,ESPUMOSO/RS,4307500,BrasilAPI v2,brasilapi_ok,-28.724720,-52.849720,Espumoso,RS,within_poligono_ibge,aceito,2026-12-25T20:56:14-03:00
+99680000,generico_localidade,CONSTANTINA/RS,4305801,BrasilAPI v2,brasilapi_ok,-27.734720,-52.992220,Constantina,RS,within_poligono_ibge,aceito,2026-12-25T20:56:18-03:00

@@ -7,11 +7,15 @@ validação: bases com CEP e latitude/longitude de qualidade desigual, em que
 parte dos pontos cai fora do Brasil, fora do estado ou fora do município
 declarado, e parte dos CEPs não pertence à faixa do município indicado.
 
-Aqui ficam só código e documentação. Nenhum dado derivado de base de
-trabalho é publicado nesta pasta: as saídas geradas a partir de uma base
-local ficam locais ou em repositório privado. As bases públicas de apoio
-(faixas de CEP por município e bbox de municípios) estão na raiz deste
-repositório.
+Aqui ficam código, documentação e, em `resultados/`, os resultados
+acumulados de fonte pública: faixas de CEP por município, divergências
+sinalizadas, bbox de municípios, coordenadas de CEP obtidas em fonte
+externa com regra de aceitação, cache das consultas e contagens
+agregadas de cada ação. Nenhum dado derivado sensível de base de
+trabalho é publicado: relações CEP → coordenada por mediana da base,
+detalhes por registro e identificadores ficam locais ou em repositório
+privado; das ações locais, só contagens agregadas entram no resumo de
+resultados.
 
 ## Ideia central
 
@@ -71,7 +75,9 @@ confiável, sinaliza-se em vez de chutar.
   reserva, no máximo 1 requisição por segundo, com User-Agent
   identificável, conforme a política de uso do serviço.
 - **Ritmo conservador:** lote de 50 para testar a via; até 250 consultas
-  por dia como ritmo de rotina. A fila típica é pequena porque a mediana
+  por dia como ritmo de rotina, com pausa entre consultas em cada fonte
+  (Nominatim no máximo 1 por segundo). Lote maior só pontual e declarado
+  no resumo de resultados. A fila típica é pequena porque a mediana
   interna resolve a maioria — é isso que destrava o uso de API gratuita
   com limite de solicitação: não varrer a base inteira pela API.
 - **Cache append-only como checkpoint:** cada CEP consultado, aceito ou
@@ -96,6 +102,7 @@ confiável, sinaliza-se em vez de chutar.
 | `determinar_coordenadas_ceps.py` | Determina coordenada para todos os CEPs do universo (CEP ok, CEP alterado e CEP doador mediano) por camadas declaradas, com comparação leave-one-out contra pontos corrigidos. |
 | `calcular_coordenada_pelo_cep_residuo.py` | Para o resíduo CEP ok + coordenada errada: resolve pela mediana interna quando há doador e monta a fila externa priorizada dos sem doador, sem usar centroide. |
 | `rodar_fila_externa_cep.py` | Roda a fila externa em lote conservador: BrasilAPI, Nominatim de reserva, cache append-only e regra de aceitação no município declarado. |
+| `consolidar_resultados_acumulados.py` | Consolida os resultados acumulados: índice local completo de todas as ações e pasta pública `resultados/` só com fonte pública e contagens agregadas. |
 
 Os scripts de base detalhada esperam o layout de colunas documentado no
 cabeçalho de cada arquivo; adapte a leitura à base da demanda. Dependências

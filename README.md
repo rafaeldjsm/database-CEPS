@@ -65,7 +65,7 @@ por município.
 ***
 # 🧭 Validação de CEP e coordenadas
 
-A pasta [cep-coordenadas](cep-coordenadas/README.md) guarda os scripts de validação de CEP e coordenadas geográficas: classificação por bbox e `within` em polígono, mediana de coordenadas por CEP a partir dos registros válidos da própria base, distância à coordenada esperada e fila externa lenta (BrasilAPI/Nominatim) só para CEP sem doador, com cache e regra de aceitação no município declarado. As bases públicas de apoio geradas nesse fluxo, `faixas_cep_municipios.csv` e `bbox_municipios.csv`, ficam na raiz deste repositório.
+A pasta [cep-coordenadas](cep-coordenadas/README.md) guarda os scripts de validação de CEP e coordenadas geográficas: classificação por bbox e `within` em polígono, mediana de coordenadas por CEP a partir dos registros válidos da própria base, distância à coordenada esperada e fila externa lenta (BrasilAPI/Nominatim) só para CEP sem doador, com cache e regra de aceitação no município declarado. As bases públicas de apoio geradas nesse fluxo, `faixas_cep_municipios.csv`, `divergencias_faixas_cep.csv` e `bbox_municipios.csv`, ficam na raiz deste repositório. Os resultados acumulados de fonte pública (coordenadas de CEP de consulta externa aceitas dentro do município, cache das consultas e contagens agregadas de cada ação) ficam em [cep-coordenadas/resultados](cep-coordenadas/resultados/RESULTADOS_ACUMULADOS.md); saídas derivadas de base de trabalho ficam locais, fora daqui.
 
 ***
 # 🔗 Referências
