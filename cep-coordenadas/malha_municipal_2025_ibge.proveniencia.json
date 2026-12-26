@@ -1,0 +1,31 @@
+{
+  "fonte": "https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2025/Brasil/BR_Municipios_2025.zip",
+  "edicao": "Malha Municipal Digital 2025 (IBGE)",
+  "vigencia_estrutura_politico_administrativa": "2025-04-30",
+  "arquivo_fonte": "BR_Municipios_2025.zip",
+  "sha256_fonte": "840bbe6f73726ef9d1460ce49fdfe01a278935c41180d3c893e25ca21db083bd",
+  "data_geracao": "2026-12-26",
+  "sistema_coordenadas": "SIRGAS 2000, geográficas (longitude, latitude)",
+  "simplificacao": "Douglas-Peucker (shapely simplify, preserve_topology=True), tolerância de 0.0002 grau (~22 m)",
+  "casas_decimais_coordenadas": 6,
+  "feicoes": 5573,
+  "codigos_unicos_CD_MUN": 5573,
+  "tipos_geometria": {
+    "Polygon": 5465,
+    "MultiPolygon": 108
+  },
+  "geometrias_invalidas_apos_simplificacao": 0,
+  "geometrias_vazias": 0,
+  "vertices_antes": 20015633,
+  "vertices_depois": 3463820,
+  "bbox": [
+    -73.98681,
+    -33.75115,
+    -28.84764,
+    5.26962
+  ],
+  "soma_AREA_KM2": 8509360.863,
+  "arquivo_saida": "malha_municipal_2025_ibge.geojson",
+  "tamanho_bytes": 83417232,
+  "sha256_saida": "4840f7f4b5a15dc2d481b7ef582e2167195dcf6a91ec80075bcd3f97193a6109"
+}
