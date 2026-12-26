@@ -37,11 +37,13 @@ A própria base resolve a maioria dos casos, sem API:
    a distância entre a coordenada indicada e a esperada pelo CEP. Isso pega
    discrepantes que passariam na validação grosseira por bbox: ponto dentro
    do retângulo do município, mas longe dos demais pontos do mesmo CEP.
-4. **Resíduo sem doador vai para fila externa lenta.** CEP específico
-   raramente tem doador na base. Para esses, e só para esses, consulta-se
-   fonte externa em lote conservador, com cache append-only e regra de
-   aceitação (abaixo). O centroide do município deixa de ser a correção
-   padrão e vira último recurso declarado.
+4. **Resíduo sem doador consulta o CNEFE, depois a fila externa lenta.**
+   CEP específico raramente tem doador na base. A mediana dos endereços
+   do CNEFE (IBGE) por CEP resolve a maior parte desse resíduo localmente,
+   sem API. Só o que o CNEFE não tem vai para fonte externa em lote
+   conservador, com cache append-only e regra de aceitação (abaixo). O
+   centroide do município deixa de ser a correção padrão e vira último
+   recurso declarado.
 
 ## Fluxo de validação
 
@@ -57,7 +59,8 @@ base de entrada (CEP, município, UF, latitude, longitude)
   │     (faixas_cep_municipios.csv, na raiz do repositório)
   ├─ 4. registros ok → mediana lat/lon por CEP (doadores)
   ├─ 5. distância leave-one-out à mediana do CEP → discrepantes
-  └─ 6. CEP ok + coordenada errada + sem doador → fila externa lenta
+  └─ 6. CEP ok + coordenada errada + sem doador → mediana do CNEFE;
+        sem CNEFE → fila externa lenta
 ```
 
 Diagnósticos prováveis de coordenada errada, registrados sem correção
@@ -90,6 +93,39 @@ confiável, sinaliza-se em vez de chutar.
 - **Priorização:** CEP específico antes de genérico; dentro do tipo, mais
   registros primeiro.
 
+## Conferência oficial: CNEFE (IBGE)
+
+A mediana interna não tem conferência externa: doador que passa na
+triagem por faixa e bbox não é ponto conferido. A fonte oficial de
+conferência é o Cadastro Nacional de Endereços para Fins Estatísticos
+(CNEFE), microdados do Censo Demográfico 2022 divulgados pelo IBGE em
+21/05/2024: CEP, latitude e longitude de cada endereço, CSV por UF,
+111.102.875 endereços e 931.499 CEPs distintos na varredura de
+26/12/2026. Agrupar os pontos por CEP e tirar a mediana monta a
+relação `CEP -> coordenada` sem limite de requisições; o custo é baixar
+cerca de 3,7 GB uma vez e varrer em fluxo.
+
+- A mediana principal usa só pontos de nível de endereço
+  (`NV_GEO_COORD` 1 = coordenada original, 2 = modificada para
+  apartamentos); 3 = estimada, 4 = face de quadra, 5 = localidade e
+  6 = setor censitário entram só na mediana de comparação e na marca
+  de qualidade (`parcela_nv1_2`, dispersão dos pontos).
+- No confronto de 26/12/2026, 4.175 dos 5.026 CEPs da base (83,1%)
+  existiam no CNEFE. Semente: 1.512 de 1.909 (79,2%), distância
+  mediana de 0,643 km à mediana do CNEFE (CEP específico 0,300 km;
+  genérico 1,815 km). Coordenada de consulta externa aceita divergiu
+  muito mais: mediana de 4,330 km, 121 de 281 acima de 5 km, mesmo
+  dentro do polígono municipal — a regra de aceitação por município
+  não garante ponto perto do CEP.
+- Daqui para frente, a ordem das camadas muda: mediana interna,
+  depois mediana do CNEFE (local, sem API), e só o resíduo que o
+  CNEFE não tem vai para a fila externa lenta. Na fila de 345 CEPs,
+  284 estavam no CNEFE.
+- CEP ausente no CNEFE não é erro da base: CEP novo, de grande
+  recebedor ou genérico de localidade pode não ter endereço cadastrado
+  com aquele CEP em 2022. Os 27 CEPs sinalizados da fila externa são o
+  exemplo: só 3 existem no CNEFE.
+
 ## Scripts
 
 | Script | O que faz |
@@ -103,6 +139,8 @@ confiável, sinaliza-se em vez de chutar.
 | `calcular_coordenada_pelo_cep_residuo.py` | Para o resíduo CEP ok + coordenada errada: resolve pela mediana interna quando há doador e monta a fila externa priorizada dos sem doador, sem usar centroide. |
 | `rodar_fila_externa_cep.py` | Roda a fila externa em lote conservador: BrasilAPI, Nominatim de reserva, cache append-only e regra de aceitação no município declarado. |
 | `corrigir_27_ceps_sinalizados.py` | Corrige os CEPs sinalizados da fila externa em camadas: faixa, endereço completo/bairro no Nominatim, prefixo/vizinho e centroide grosseiro, sempre com marca de qualidade. |
+| `cnefe_mediana_por_cep.py` | Baixa os microdados do CNEFE (IBGE) com retomada e agrupa por CEP: mediana de latitude/longitude, contagem de endereços, parcela de pontos de nível de endereço e dispersão. Com lista de CEPs-alvo, varre filtrando; sem lista, gera a tabela nacional via SQLite temporário. |
+| `confrontar_cnefe_semente.py` | Confronta a mediana do CNEFE com semente, coordenadas determinadas, esperada, consulta externa e view OGU: cobertura por conjunto e distância em faixas. Detalhe por CEP local; resumo agregado publicável. |
 | `consolidar_resultados_acumulados.py` | Consolida os resultados acumulados: índice local completo de todas as ações e pasta pública `resultados/` só com fonte pública e contagens agregadas. |
 
 Os scripts de base detalhada esperam o layout de colunas documentado no
@@ -125,6 +163,12 @@ com a malha municipal do IBGE.
 - **Sinalizar é resultado válido.** Registro sem referência confiável fica
   marcado com o motivo, para conferência, em vez de receber coordenada
   inventada ou centroide silencioso.
+- **Mediana do CNEFE não é coordenada oficial do CEP.** É o ponto
+  central dos endereços cadastrados naquele CEP em 2022. CEP alterado
+  depois da coleta, com poucos endereços ou com dispersão alta rende
+  referência fraca; as marcas de qualidade vão na própria tabela.
 - **Fronteira de publicação:** código e bases de fonte pública podem ir
   para repositório público; relações CEP → coordenada derivadas de base de
-  trabalho ficam locais ou em repositório privado.
+  trabalho ficam locais ou em repositório privado. Da mediana do CNEFE,
+  publica-se só a seleção de CEPs de fonte pública, para a lista da base
+  de trabalho não vazar pela tabela.

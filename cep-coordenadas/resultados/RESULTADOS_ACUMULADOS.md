@@ -1,6 +1,6 @@
 # Resultados acumulados — CEP e coordenadas
 
-Atualizado em 2026-12-25. Aqui ficam só resultados de fonte pública e
+Atualizado em 2026-12-26. Aqui ficam só resultados de fonte pública e
 contagens agregadas das ações. Saídas derivadas de base de trabalho
 (relações CEP → coordenada por mediana da base, detalhes por registro)
 ficam locais ou em repositório privado, fora daqui. Nenhum identificador
@@ -79,6 +79,41 @@ com marca de qualidade em `correcao_27_ceps.csv` (sem endereço nem
 identificador de registro). Script:
 `../corrigir_27_ceps_sinalizados.py`.
 
+## CNEFE (IBGE): mediana por CEP e confronto com a base
+
+Varredura dos microdados do CNEFE, Censo Demográfico 2022 (CSV por UF,
+divulgados em 21/05/2024), em 26/12/2026: 111.102.875 endereços,
+931.499 CEPs distintos. Mediana de latitude/longitude por CEP, com
+pontos de nível de endereço (`NV_GEO_COORD` 1-2) como base principal,
+contagem de endereços, parcela de pontos de endereço e dispersão.
+
+Cobertura do universo de confronto (união dos conjuntos da base):
+4.175 de 5.026 CEPs no CNEFE (83,1%). Por conjunto:
+
+| Conjunto | CEPs | No CNEFE | Cobertura | Distância mediana à mediana do CNEFE |
+|---|---:|---:|---:|---:|
+| Semente (mediana da base) | 1909 | 1512 | 79,2% | 0,643 km |
+| Coordenadas determinadas | 2325 | 1828 | 78,6% | 0,661 km |
+| Consulta externa aceita | 318 | 281 | 88,4% | 4,330 km |
+| Correção dos 27 sinalizados | 27 | 3 | 11,1% | 0,939 km (3 CEPs) |
+| View OGU agregada (só cobertura) | 4902 | 4063 | 82,9% | — |
+
+CEP específico da semente: cobertura de 84,8% e distância mediana de
+0,300 km; genérico de localidade: 68,9% e 1,815 km. Acima de 10 km da
+mediana do CNEFE: 45 CEPs da semente, 95 das determinadas (50 na
+camada circular de pontos já corrigidos) e 67 da consulta externa
+aceita — a coordenada externa dentro do polígono municipal pode estar
+longe do CEP, e o CNEFE, quando tem o CEP, é referência melhor que a
+API. Detalhe por CEP fica local; aqui só agregados.
+
+Arquivos: `cnefe_mediana_ceps_publicos.csv` (4.090 CEPs de fonte
+pública: view OGU, consulta externa aceita e correção dos
+sinalizados), `confronto_cnefe_resumo.csv` e `.md`,
+`confronto_cnefe_por_camada.csv`, `cnefe_varredura_resumo.json`.
+Scripts: `../cnefe_mediana_por_cep.py` e
+`../confrontar_cnefe_semente.py`. Microdados do CNEFE não são
+republicados aqui; o script baixa do IBGE quando precisar.
+
 ## Ações com saída local (só contagens agregadas)
 
 | Ação | Resultado agregado |
@@ -86,5 +121,7 @@ identificador de registro). Script:
 | Semente por mediana da base detalhada | 1909 CEPs aproveitáveis |
 | Coordenada esperada por CEP (fase intermediária) | 2260 CEPs |
 | Coordenadas determinadas por todas as camadas | 2325 CEPs |
+| Mediana do CNEFE dos CEPs da união da base | 4175 de 5026 CEPs |
+| Confronto CNEFE × semente, detalhe por CEP | 1512 CEPs comparáveis |
 
 Método, scripts e ressalvas no `README.md` da pasta `cep-coordenadas`.
