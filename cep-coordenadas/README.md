@@ -102,6 +102,7 @@ confiável, sinaliza-se em vez de chutar.
 | `determinar_coordenadas_ceps.py` | Determina coordenada para todos os CEPs do universo (CEP ok, CEP alterado e CEP doador mediano) por camadas declaradas, com comparação leave-one-out contra pontos corrigidos. |
 | `calcular_coordenada_pelo_cep_residuo.py` | Para o resíduo CEP ok + coordenada errada: resolve pela mediana interna quando há doador e monta a fila externa priorizada dos sem doador, sem usar centroide. |
 | `rodar_fila_externa_cep.py` | Roda a fila externa em lote conservador: BrasilAPI, Nominatim de reserva, cache append-only e regra de aceitação no município declarado. |
+| `corrigir_27_ceps_sinalizados.py` | Corrige os CEPs sinalizados da fila externa em camadas: faixa, endereço completo/bairro no Nominatim, prefixo/vizinho e centroide grosseiro, sempre com marca de qualidade. |
 | `consolidar_resultados_acumulados.py` | Consolida os resultados acumulados: índice local completo de todas as ações e pasta pública `resultados/` só com fonte pública e contagens agregadas. |
 
 Os scripts de base detalhada esperam o layout de colunas documentado no

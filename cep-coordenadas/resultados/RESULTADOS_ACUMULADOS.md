@@ -57,6 +57,28 @@ OpenStreetMap são © contribuidores do OpenStreetMap (ODbL).
 Arquivos: `coordenadas_cep_externa_aceitas.csv` (só aceitas) e
 `cache_consultas_cep_externa.csv` (todas as consultas, com decisão).
 
+## Correção dos 27 CEPs sinalizados
+
+Os 27 sinalizados da fila (5 fora do município, 22 sem coordenada)
+foram tratados em camadas declaradas, em 25/12/2026: conferência de
+faixa (os 27 CEPs estão na faixa do município declarado; o problema
+era o ponto retornado ou a ausência dele), endereço completo e bairro
+no Nominatim (ViaCEP confirmou só 2 dos 27 CEPs; 25 constam
+inexistentes lá), prefixo de 5 dígitos / CEP vizinho aceito e, só no
+fim, centroide do município marcado como grosseiro.
+
+| Camada de resolução | CEPs |
+|---|---:|
+| endereço completo geocodificado | 1 |
+| bairro/logradouro geocodificado (aproximada; 2 são ponto da cidade) | 20 |
+| prefixo de 5 dígitos / CEP vizinho (aproximada) | 3 |
+| centroide do município (grosseira) | 3 |
+
+Todos os 27 terminam `within` no polígono municipal do IBGE, cada um
+com marca de qualidade em `correcao_27_ceps.csv` (sem endereço nem
+identificador de registro). Script:
+`../corrigir_27_ceps_sinalizados.py`.
+
 ## Ações com saída local (só contagens agregadas)
 
 | Ação | Resultado agregado |
