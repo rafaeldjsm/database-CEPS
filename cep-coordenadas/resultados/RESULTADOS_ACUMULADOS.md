@@ -1,6 +1,6 @@
 # Resultados acumulados — CEP e coordenadas
 
-Atualizado em 2026-12-26. Aqui ficam só resultados de fonte pública e
+Atualizado em 2027-01-01. Aqui ficam só resultados de fonte pública e
 contagens agregadas das ações. Saídas derivadas de base de trabalho
 (relações CEP → coordenada por mediana da base, detalhes por registro)
 ficam locais ou em repositório privado, fora daqui. Nenhum identificador
@@ -11,14 +11,22 @@ de registro, endereço ou dado sensível é publicado nesta pasta.
 | Arquivo | Linhas | Fonte |
 |---|---:|---|
 | [`faixas_cep_municipios.csv`](../../faixas_cep_municipios.csv) | 6614 | Faixas municipais limpas, código IBGE |
-| [`divergencias_faixas_cep.csv`](../../divergencias_faixas_cep.csv) | 94 | Sinalizadas na limpeza, sem correção no escuro |
+| [`divergencias_faixas_cep.csv`](../../divergencias_faixas_cep.csv) | 0 | Sem divergências após o preenchimento dos códigos IBGE em 2027-01-01 |
 | [`bbox_municipios.csv`](../../bbox_municipios.csv) | 5570 | Malha municipal do IBGE (retângulo lat/lon) |
 
 Esses três ficam na raiz do repositório, sem cópia nesta pasta.
 
 Conferência cruzada: nenhuma faixa municipal fora da faixa oficial da
-respectiva UF; as divergências restantes são localidades sem código
-IBGE na base de origem.
+respectiva UF. Em 2027-01-01, as 94 linhas sem código IBGE (80
+localidades) foram preenchidas pela chave nome+UF contra a malha
+municipal do IBGE, com aprovação registrada: 89 linhas com nome idêntico
+após normalização e 5 com variante de grafia ou nome antigo (Amparo da
+Serra/MG, Lagoa do Itaenga/PE, Boa Saúde/RN, São Valério da
+Natividade/TO e Couto de Magalhães/TO). Resultado conferido: código nas
+6.614 linhas, 5.570 códigos únicos, exatamente o conjunto de
+`bbox_municipios.csv`, nenhuma sobreposição de faixa entre municípios
+diferentes e `divergencias_faixas_cep.csv` só com o cabeçalho. Nome,
+categoria e latitude/longitude dessas linhas não foram alterados.
 
 ## Consulta externa de coordenadas por CEP
 

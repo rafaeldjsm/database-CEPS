@@ -130,7 +130,7 @@ cerca de 3,7 GB uma vez e varrer em fluxo.
 
 | Script | O que faz |
 |---|---|
-| `gerar_bases.py` | Gera as bases públicas de apoio: faixas de CEP por município limpas a partir de `ceps.xlsx`, com conferência cruzada por UF, e bbox de municípios da malha do IBGE. |
+| `gerar_bases.py` | Gera as bases públicas de apoio: faixas de CEP por município limpas a partir de `ceps.xlsx`, com conferência cruzada por UF, e bbox de municípios da malha do IBGE. Inclui o mapeamento nome+UF aprovado em 2027-01-01 que preenche o `cod_ibge` das 94 linhas sem código na origem (89 por nome idêntico normalizado, 5 por variante de grafia/nome antigo). |
 | `conferir_faixas_uf_e_coords.py` | Confere faixa municipal contra faixa oficial da UF e avalia uma relação CEP → coordenada contra faixa e bbox do município. |
 | `coordenadas_medias_por_cep.py` | Versão genérica em duas camadas: mediana por CEP dos registros válidos da própria base; consulta externa lenta só para faltantes, com cache e checkpoint. |
 | `gerar_semente_coordenadas_far.py` | Semente de coordenadas por CEP a partir de base detalhada com latitude/longitude: mediana só de registros válidos, sinalizados fora, diagnósticos prováveis sem correção. |
